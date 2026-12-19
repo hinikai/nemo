@@ -2,6 +2,7 @@
 import React, { useEffect, useMemo, useRef, useState } from "react";
 import { createRoot } from "react-dom/client";
 import "./styles.css";
+import ChineseIsland from "./ChineseIsland";
 
 const games = [
   {
@@ -96,14 +97,15 @@ function App() {
   const currentGame = games.find((game) => game.id === activeGame);
 
   return (
-    <main className={`app ${["home", "english", "manager"].includes(activeGame) ? "world" : ""}`}>
+    <main className={`app ${["home", "english", "chinese", "manager"].includes(activeGame) ? "world" : ""}`}>
       <header className="world-header">
         <button className="brand" onClick={() => setActiveGame("home")}>✦ NEMO 的世界 <small>STAY CURIOUS, LITTLE EXPLORER</small></button>
-        <nav>{[["home","我的世界"],["manager","游戏乐园"],["english","英语小岛"]].map(([id,label]) => <button className={activeGame === id ? "active" : ""} key={id} onClick={() => setActiveGame(id)}>{label}</button>)}</nav>
+        <nav>{[["home","我的世界"],["manager","游戏乐园"],["english","英语小岛"],["chinese","语文小岛"]].map(([id,label]) => <button className={activeGame === id ? "active" : ""} key={id} onClick={() => setActiveGame(id)}>{label}</button>)}</nav>
         <span className="profile">🧑🏻‍🚀 NEMO · 7 岁半</span>
       </header>
-      {activeGame === "home" && <section className="world-home"><div className="hero"><div><div className="eyebrow">HELLO, LITTLE EXPLORER!</div><h1>世界很大，<br/>从好奇心出发 <em>✦</em></h1><p>嗨，NEMO！欢迎来到你的小小宇宙。<br/>玩一场游戏，学一个单词，每天发现一点新奇。</p><button onClick={() => setActiveGame("english")}>开启今天的探索 ↗</button><small>为 7 岁半的你，装下无限可能。</small></div><div className="universe" aria-hidden="true"><span className="floating f1">Aa</span><div className="little-planet">🌱<strong>NEMO</strong><small>好奇心正在生长</small></div><span className="floating f2">🎮</span><span className="spark">✧</span></div></div><div className="section-heading"><h2>今天，想去哪儿？</h2><span>两种探索，一样精彩</span></div><div className="world-modules"><button className="module play-module" onClick={() => setActiveGame("manager")}><span>🎮</span><small>PLAY & DISCOVER / 01</small><h2>游戏乐园 ↗</h2><p>在挑战里动动脑，在冒险里长大。</p><b>8 个小游戏 · 随时出发</b></button><button className="module learn-module" onClick={() => setActiveGame("english")}><span>🏝️</span><small>LEARN & GROW / 02</small><h2>英语小岛 ↗</h2><p>听一听，说一说，和世界打个招呼。</p><b>3 个主题 · 收集你的新单词</b></button></div><div className="world-note">☀ <div><strong>小小探索，也值得庆祝</strong><p>不用着急，每天认识一点点，世界就会变大一点点。</p></div><span>✿</span></div><footer>NEMO’S WORLD <span>保持好奇，慢慢长大。</span></footer></section>}
+      {activeGame === "home" && <section className="world-home"><div className="hero"><div><div className="eyebrow">HELLO, LITTLE EXPLORER!</div><h1>世界很大，<br/>从好奇心出发 <em>✦</em></h1><p>嗨，NEMO！欢迎来到你的小小宇宙。<br/>玩一场游戏，学一个单词，每天发现一点新奇。</p><button onClick={() => setActiveGame("english")}>开启今天的探索 ↗</button><small>为 7 岁半的你，装下无限可能。</small></div><div className="universe" aria-hidden="true"><span className="floating f1">Aa</span><div className="little-planet">🌱<strong>NEMO</strong><small>好奇心正在生长</small></div><span className="floating f2">🎮</span><span className="spark">✧</span></div></div><div className="section-heading"><h2>今天，想去哪儿？</h2><span>每天都有新发现</span></div><div className="world-modules"><button className="module play-module" onClick={() => setActiveGame("manager")}><span>🎮</span><small>PLAY & DISCOVER / 01</small><h2>游戏乐园 ↗</h2><p>在挑战里动动脑，在冒险里长大。</p><b>8 个小游戏 · 随时出发</b></button><button className="module learn-module" onClick={() => setActiveGame("english")}><span>🏝️</span><small>LEARN & GROW / 02</small><h2>英语小岛 ↗</h2><p>听一听，说一说，和世界打个招呼。</p><b>3 个主题 · 收集你的新单词</b></button><button className="module learn-module" onClick={() => setActiveGame("chinese")}><span>🌿</span><h2>语文小岛 ↗</h2><p>读字词，写短句，让想象发芽。</p><b>寒假字词句练习</b></button></div><div className="world-note">☀ <div><strong>小小探索，也值得庆祝</strong><p>不用着急，每天认识一点点，世界就会变大一点点。</p></div><span>✿</span></div><footer>NEMO’S WORLD <span>保持好奇，慢慢长大。</span></footer></section>}
       {activeGame === "english" && <EnglishIsland />}
+      {activeGame === "chinese" && <ChineseIsland />}
       {currentGame && <div className="game-return"><button onClick={() => setActiveGame("manager")}>← 返回游戏乐园</button><strong>{currentGame.name}</strong></div>}
 
       {activeGame === "manager" && <GameManager onSelect={setActiveGame} />}

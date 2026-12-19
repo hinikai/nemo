@@ -1,0 +1,4019 @@
+[
+  {
+    "id": "lower-r1",
+    "title": "第1课 古诗二首",
+    "unit": 1,
+    "cards": [
+      {
+        "char": "诗",
+        "pinyin": "shī",
+        "words": [
+          "古诗",
+          "诗歌"
+        ],
+        "reason": "讠表意，寺表声，指有节奏、韵律的文字。",
+        "idiom": "诗情画意",
+        "sentence": "古诗像一幅小画。",
+        "rhetoric": "比喻",
+        "lessonWords": [
+          "古诗"
+        ]
+      },
+      {
+        "char": "碧",
+        "pinyin": "bì",
+        "words": [
+          "碧玉",
+          "碧绿"
+        ],
+        "reason": "从玉、石，白表声，表示青绿色。",
+        "idiom": "碧空如洗",
+        "sentence": "碧玉般的湖水闪着光。",
+        "rhetoric": "比喻",
+        "lessonWords": [
+          "碧玉"
+        ]
+      },
+      {
+        "char": "妆",
+        "pinyin": "zhuɑ̄ng",
+        "words": [
+          "化妆",
+          "红妆"
+        ],
+        "reason": "女表意，丬表声，指修饰、打扮。",
+        "idiom": "浓妆淡抹",
+        "sentence": "春风给柳树化妆。",
+        "rhetoric": "拟人",
+        "lessonWords": [
+          "妆成"
+        ]
+      },
+      {
+        "char": "绿",
+        "pinyin": "lǜ",
+        "words": [
+          "绿叶",
+          "绿色"
+        ],
+        "reason": "纟表意，录表声，原指一种丝的颜色。",
+        "idiom": "绿树成荫",
+        "sentence": "绿叶在风中跳舞。",
+        "rhetoric": "拟人",
+        "lessonWords": [
+          "绿丝绦"
+        ]
+      },
+      {
+        "char": "丝",
+        "pinyin": "sī",
+        "words": [
+          "丝线",
+          "雨丝"
+        ],
+        "reason": "古文字像两束丝，指细长的丝线。",
+        "idiom": "一丝不苟",
+        "sentence": "雨丝像细细的银线。",
+        "rhetoric": "比喻",
+        "lessonWords": [
+          "绿丝绦"
+        ]
+      },
+      {
+        "char": "剪",
+        "pinyin": "jiɑ̌n",
+        "words": [
+          "剪刀",
+          "剪纸"
+        ],
+        "reason": "刀表意，前表声，指用刀具剪断。",
+        "idiom": null,
+        "sentence": "剪刀张开了小嘴。",
+        "rhetoric": "拟人",
+        "lessonWords": [
+          "剪刀"
+        ]
+      },
+      {
+        "char": "童",
+        "pinyin": "tóng",
+        "words": [
+          "儿童",
+          "童年"
+        ],
+        "reason": "记字提示，上下结构，下面是“里”。",
+        "idiom": "童心未泯",
+        "sentence": "儿童像小鸟一样跑进校园。",
+        "rhetoric": "比喻",
+        "lessonWords": [
+          "儿童"
+        ]
+      },
+      {
+        "char": "归",
+        "pinyin": "guī",
+        "words": [
+          "归来",
+          "回归"
+        ],
+        "reason": "记字提示，右边是“彐”，表示返回。",
+        "idiom": "满载而归",
+        "sentence": "归来的小燕子是春天的信使。",
+        "rhetoric": "比喻",
+        "lessonWords": [
+          "归来"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "lower-r2",
+    "title": "第2课 找春天",
+    "unit": 1,
+    "cards": [
+      {
+        "char": "冲",
+        "pinyin": "chōng",
+        "words": [
+          "冲出",
+          "冲动"
+        ],
+        "reason": "记字提示，左边两点水，右边“中”。",
+        "idiom": "横冲直撞",
+        "sentence": "小狗像箭一样冲出院子。",
+        "rhetoric": "比喻",
+        "lessonWords": [
+          "冲出"
+        ]
+      },
+      {
+        "char": "寻",
+        "pinyin": "xún",
+        "words": [
+          "寻找",
+          "寻人"
+        ],
+        "reason": "记字提示，上“彐”下“寸”，表示寻找。",
+        "idiom": "寻根问底",
+        "sentence": "春风在寻找花香。",
+        "rhetoric": "拟人",
+        "lessonWords": [
+          "寻找"
+        ]
+      },
+      {
+        "char": "眉",
+        "pinyin": "méi",
+        "words": [
+          "眉毛",
+          "眉头"
+        ],
+        "reason": "古文字像眼睛上面的眉毛。",
+        "idiom": "眉开眼笑",
+        "sentence": "眉毛像两弯小月牙。",
+        "rhetoric": "比喻",
+        "lessonWords": [
+          "眉毛"
+        ]
+      },
+      {
+        "char": "吐",
+        "pinyin": "tǔ",
+        "words": [
+          "吐出",
+          "吞吐"
+        ],
+        "reason": "口表意，土表声，指从口里出来。",
+        "idiom": "吞吞吐吐",
+        "sentence": "柳树吐出了嫩绿的小舌头。",
+        "rhetoric": "拟人",
+        "lessonWords": [
+          "吐出"
+        ]
+      },
+      {
+        "char": "闻",
+        "pinyin": "wén",
+        "words": [
+          "闻到",
+          "新闻"
+        ],
+        "reason": "耳表意，门表声，古义与听有关。",
+        "idiom": "闻鸡起舞",
+        "sentence": "闻到花香，小蜜蜂唱起了歌。",
+        "rhetoric": "拟人",
+        "lessonWords": [
+          "闻到"
+        ]
+      },
+      {
+        "char": "柳",
+        "pinyin": "liǔ",
+        "words": [
+          "柳枝",
+          "柳树"
+        ],
+        "reason": "木表意，卯表声，是一种树。",
+        "idiom": "花红柳绿",
+        "sentence": "柳枝像细长的丝带。",
+        "rhetoric": "比喻",
+        "lessonWords": [
+          "柳枝"
+        ]
+      },
+      {
+        "char": "荡",
+        "pinyin": "dɑ̀ng",
+        "words": [
+          "荡秋千",
+          "飘荡"
+        ],
+        "reason": "艹表意，汤表声，有摇动的意思。",
+        "idiom": "随风飘荡",
+        "sentence": "歌声像小船，在空中飘荡。",
+        "rhetoric": "比喻",
+        "lessonWords": [
+          "荡秋千"
+        ]
+      },
+      {
+        "char": "桃",
+        "pinyin": "tɑ́o",
+        "words": [
+          "桃花",
+          "桃子"
+        ],
+        "reason": "木表意，兆表声，是一种果树。",
+        "idiom": "桃红柳绿",
+        "sentence": "桃花露出了粉红的笑脸。",
+        "rhetoric": "拟人",
+        "lessonWords": [
+          "桃花"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "lower-r3",
+    "title": "第3课 开满鲜花的小路",
+    "unit": 1,
+    "cards": [
+      {
+        "char": "鲜",
+        "pinyin": "xiɑ̄n",
+        "words": [
+          "鲜花",
+          "鲜艳"
+        ],
+        "reason": "记字提示，左鱼右羊，有新鲜的意思。",
+        "idiom": "鲜为人知",
+        "sentence": "鲜花向我点头。",
+        "rhetoric": "拟人",
+        "lessonWords": [
+          "鲜花"
+        ]
+      },
+      {
+        "char": "原",
+        "pinyin": "yuɑ́n",
+        "words": [
+          "原来",
+          "草原"
+        ],
+        "reason": "古文字与泉水有关，今常指起初。",
+        "idiom": "原原本本",
+        "sentence": "草原像绿色的海洋。",
+        "rhetoric": "比喻",
+        "lessonWords": [
+          "原来"
+        ]
+      },
+      {
+        "char": "叔",
+        "pinyin": "shū",
+        "words": [
+          "叔叔",
+          "大叔"
+        ],
+        "reason": "记字提示，右边“又”，古文字像手。",
+        "idiom": null,
+        "sentence": "叔叔像大树一样护着我。",
+        "rhetoric": "比喻",
+        "lessonWords": [
+          "大叔",
+          "叔叔"
+        ]
+      },
+      {
+        "char": "通",
+        "pinyin": "tōng",
+        "words": [
+          "通过",
+          "通知"
+        ],
+        "reason": "辶表意，甬表声，有通行的意思。",
+        "idiom": "神通广大",
+        "sentence": "小河唱着歌，通过了山谷。",
+        "rhetoric": "拟人",
+        "lessonWords": [
+          "通往"
+        ]
+      },
+      {
+        "char": "巧",
+        "pinyin": "qiɑ̌o",
+        "words": [
+          "正巧",
+          "灵巧"
+        ],
+        "reason": "记字提示，左工右丂，表示灵巧。",
+        "idiom": "心灵手巧",
+        "sentence": "灵巧的小手像两只蝴蝶。",
+        "rhetoric": "比喻",
+        "lessonWords": [
+          "正巧"
+        ]
+      },
+      {
+        "char": "惊",
+        "pinyin": "jīng",
+        "words": [
+          "惊奇",
+          "惊喜"
+        ],
+        "reason": "忄表意，京表声，与心情有关。",
+        "idiom": "大惊小怪",
+        "sentence": "惊喜像一颗糖，甜进心里。",
+        "rhetoric": "比喻",
+        "lessonWords": [
+          "惊奇"
+        ]
+      },
+      {
+        "char": "礼",
+        "pinyin": "lǐ",
+        "words": [
+          "礼物",
+          "礼貌"
+        ],
+        "reason": "记字提示，左边礻，与礼仪有关。",
+        "idiom": "彬彬有礼",
+        "sentence": "礼物里装着春天的微笑。",
+        "rhetoric": "拟人",
+        "lessonWords": [
+          "礼物"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "lower-r4",
+    "title": "第4课 邓小平爷爷植树",
+    "unit": 1,
+    "cards": [
+      {
+        "char": "邓",
+        "pinyin": "dèng",
+        "words": [
+          "姓邓",
+          "邓州"
+        ],
+        "reason": "记字提示，左又右阝，常用作姓。",
+        "idiom": null,
+        "sentence": "姓邓的爷爷像大树一样守护我们。",
+        "rhetoric": "比喻",
+        "lessonWords": [
+          "邓小平"
+        ]
+      },
+      {
+        "char": "植",
+        "pinyin": "zhí",
+        "words": [
+          "植树",
+          "植物"
+        ],
+        "reason": "木表意，直表声，指栽种。",
+        "idiom": null,
+        "sentence": "植物伸了个懒腰。",
+        "rhetoric": "拟人",
+        "lessonWords": [
+          "植树"
+        ]
+      },
+      {
+        "char": "格",
+        "pinyin": "gé",
+        "words": [
+          "格外",
+          "方格"
+        ],
+        "reason": "木表意，各表声，可指格子、标准。",
+        "idiom": "格格不入",
+        "sentence": "方格像一个个小房间。",
+        "rhetoric": "比喻",
+        "lessonWords": [
+          "格外"
+        ]
+      },
+      {
+        "char": "引",
+        "pinyin": "yǐn",
+        "words": [
+          "引路",
+          "吸引"
+        ],
+        "reason": "从弓、丨，本有拉弓的意思。",
+        "idiom": "引人注目",
+        "sentence": "花香吸引小蝴蝶来跳舞。",
+        "rhetoric": "拟人",
+        "lessonWords": [
+          "引人注目"
+        ]
+      },
+      {
+        "char": "注",
+        "pinyin": "zhù",
+        "words": [
+          "注意",
+          "注水"
+        ],
+        "reason": "氵表意，主表声，原指灌入。",
+        "idiom": "引人注目",
+        "sentence": "给花盆注水，小花笑了。",
+        "rhetoric": "拟人",
+        "lessonWords": [
+          "引人注目"
+        ]
+      },
+      {
+        "char": "满",
+        "pinyin": "mɑ̌n",
+        "words": [
+          "满意",
+          "满足"
+        ],
+        "reason": "氵提示与水有关，有充满的意思。",
+        "idiom": "满载而归",
+        "sentence": "满意的笑容像一朵花。",
+        "rhetoric": "比喻",
+        "lessonWords": [
+          "满意"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "lower-g1",
+    "title": "语文园地一",
+    "unit": 1,
+    "cards": [
+      {
+        "char": "剧",
+        "pinyin": "jù",
+        "words": [
+          "戏剧",
+          "剧场"
+        ],
+        "reason": "记字提示，右边刂，今可指戏剧。",
+        "idiom": null,
+        "sentence": "戏剧是一扇想象的窗。",
+        "rhetoric": "比喻",
+        "lessonWords": [
+          "剧场"
+        ]
+      },
+      {
+        "char": "场",
+        "pinyin": "chɑ̌ng",
+        "words": [
+          "广场",
+          "场地"
+        ],
+        "reason": "土表意，是活动的地方。",
+        "idiom": null,
+        "sentence": "广场像一块大棋盘。",
+        "rhetoric": "比喻",
+        "lessonWords": [
+          "剧场"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "lower-r5",
+    "title": "第5课 雷锋叔叔，你在哪里",
+    "unit": 2,
+    "cards": [
+      {
+        "char": "雷",
+        "pinyin": "léi",
+        "words": [
+          "雷声",
+          "雷雨"
+        ],
+        "reason": "雨提示天气现象，下边是田。",
+        "idiom": "雷厉风行",
+        "sentence": "雷声像大鼓一样响。",
+        "rhetoric": "比喻",
+        "lessonWords": [
+          "雷锋"
+        ]
+      },
+      {
+        "char": "锋",
+        "pinyin": "fēng",
+        "words": [
+          "刀锋",
+          "锋利"
+        ],
+        "reason": "钅表意，夆表声，指刀剑尖利的部分。",
+        "idiom": "锋芒毕露",
+        "sentence": "刀锋像一道银光。",
+        "rhetoric": "比喻",
+        "lessonWords": [
+          "雷锋"
+        ]
+      },
+      {
+        "char": "昨",
+        "pinyin": "zuó",
+        "words": [
+          "昨天",
+          "昨日"
+        ],
+        "reason": "日表意，乍表声，指前一天。",
+        "idiom": null,
+        "sentence": "昨天像一只小船，轻轻划走了。",
+        "rhetoric": "比喻",
+        "lessonWords": [
+          "昨天"
+        ]
+      },
+      {
+        "char": "背",
+        "pinyin": "bēi",
+        "words": [
+          "背包",
+          "背着"
+        ],
+        "reason": "月（肉）表意，北表声，与身体有关。",
+        "idiom": "汗流浃背",
+        "sentence": "背包像个小伙伴，陪我上学。",
+        "rhetoric": "比喻",
+        "lessonWords": [
+          "背着"
+        ]
+      },
+      {
+        "char": "洒",
+        "pinyin": "sɑ̌",
+        "words": [
+          "洒水",
+          "洒落"
+        ],
+        "reason": "氵表意，西表声，与水有关。",
+        "idiom": null,
+        "sentence": "月亮洒落了一地银光。",
+        "rhetoric": "拟人",
+        "lessonWords": [
+          "洒下"
+        ]
+      },
+      {
+        "char": "汗",
+        "pinyin": "hɑ̀n",
+        "words": [
+          "汗水",
+          "出汗"
+        ],
+        "reason": "氵表意，干表声，指流出的汗水。",
+        "idiom": "汗流浃背",
+        "sentence": "汗水像小珍珠，挂在额头上。",
+        "rhetoric": "比喻",
+        "lessonWords": [
+          "汗滴"
+        ]
+      },
+      {
+        "char": "温",
+        "pinyin": "wēn",
+        "words": [
+          "温暖",
+          "温水"
+        ],
+        "reason": "氵提示与水有关，有暖的意思。",
+        "idiom": "温故知新",
+        "sentence": "温水像妈妈的手，轻轻暖着我。",
+        "rhetoric": "比喻",
+        "lessonWords": [
+          "温暖"
+        ]
+      },
+      {
+        "char": "暖",
+        "pinyin": "nuɑ̌n",
+        "words": [
+          "暖和",
+          "暖风"
+        ],
+        "reason": "日表意，爰表声，与温度有关。",
+        "idiom": "春暖花开",
+        "sentence": "暖风轻轻摸着我的脸。",
+        "rhetoric": "拟人",
+        "lessonWords": [
+          "温暖"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "lower-r6",
+    "title": "第6课 千人糕",
+    "unit": 2,
+    "cards": [
+      {
+        "char": "桌",
+        "pinyin": "zhuō",
+        "words": [
+          "桌子",
+          "书桌"
+        ],
+        "reason": "木提示材料，下部是木。",
+        "idiom": null,
+        "sentence": "书桌是书本的小家。",
+        "rhetoric": "比喻",
+        "lessonWords": [
+          "桌子"
+        ]
+      },
+      {
+        "char": "尝",
+        "pinyin": "chɑ́ng",
+        "words": [
+          "品尝",
+          "尝试"
+        ],
+        "reason": "记字提示，上下结构，下面是云。",
+        "idiom": null,
+        "sentence": "品尝蜂蜜，甜味像小溪流过舌尖。",
+        "rhetoric": "比喻",
+        "lessonWords": [
+          "尝过"
+        ]
+      },
+      {
+        "char": "买",
+        "pinyin": "mɑ̌i",
+        "words": [
+          "买菜",
+          "买书"
+        ],
+        "reason": "记字提示，上面是乛，表示购入。",
+        "idiom": null,
+        "sentence": "买书就是给心灵添一扇窗。",
+        "rhetoric": "比喻",
+        "lessonWords": [
+          "买过"
+        ]
+      },
+      {
+        "char": "具",
+        "pinyin": "jù",
+        "words": [
+          "工具",
+          "玩具"
+        ],
+        "reason": "记字提示，里面有三横，指器物等。",
+        "idiom": "独具匠心",
+        "sentence": "玩具小熊在床头等我。",
+        "rhetoric": "拟人",
+        "lessonWords": [
+          "农具",
+          "工具"
+        ]
+      },
+      {
+        "char": "甘",
+        "pinyin": "gɑ̄n",
+        "words": [
+          "甘甜",
+          "甘心"
+        ],
+        "reason": "古文字像口中含着食物，表示甜美。",
+        "idiom": "同甘共苦",
+        "sentence": "甘甜的泉水像蜜一样。",
+        "rhetoric": "比喻",
+        "lessonWords": [
+          "甘蔗"
+        ]
+      },
+      {
+        "char": "汁",
+        "pinyin": "zhī",
+        "words": [
+          "果汁",
+          "汤汁"
+        ],
+        "reason": "氵表意，十表声，指液体。",
+        "idiom": null,
+        "sentence": "果汁像一杯金色的阳光。",
+        "rhetoric": "比喻",
+        "lessonWords": [
+          "甘蔗汁"
+        ]
+      },
+      {
+        "char": "甜",
+        "pinyin": "tiɑ́n",
+        "words": [
+          "甜菜",
+          "香甜"
+        ],
+        "reason": "从甘、舌，舌头尝到甘美的味道。",
+        "idiom": "甜言蜜语",
+        "sentence": "香甜的梦像一颗糖。",
+        "rhetoric": "比喻",
+        "lessonWords": [
+          "甜菜"
+        ]
+      },
+      {
+        "char": "菜",
+        "pinyin": "cɑ̀i",
+        "words": [
+          "白菜",
+          "青菜"
+        ],
+        "reason": "艹表意，采表声，指可食用的植物。",
+        "idiom": null,
+        "sentence": "白菜穿着层层绿裙子。",
+        "rhetoric": "拟人",
+        "lessonWords": [
+          "甜菜"
+        ]
+      },
+      {
+        "char": "劳",
+        "pinyin": "lɑ́o",
+        "words": [
+          "劳动",
+          "辛劳"
+        ],
+        "reason": "记字提示，下面是力，与出力干活有关。",
+        "idiom": "不劳而获",
+        "sentence": "劳动的汗水像珍珠一样亮。",
+        "rhetoric": "比喻",
+        "lessonWords": [
+          "劳动"
+        ]
+      },
+      {
+        "char": "应",
+        "pinyin": "yīng",
+        "words": [
+          "应该",
+          "应当"
+        ],
+        "reason": "记字提示，广字头，注意里面的点撇。",
+        "idiom": "应有尽有",
+        "sentence": "我们难道不应该爱护花草吗？",
+        "rhetoric": "反问",
+        "lessonWords": [
+          "应该"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "lower-r7",
+    "title": "第7课 我不是最弱小的",
+    "unit": 2,
+    "cards": [
+      {
+        "char": "弱",
+        "pinyin": "ruò",
+        "words": [
+          "弱小",
+          "软弱"
+        ],
+        "reason": "记字提示，左右两部分相似，表示力量小。",
+        "idiom": "弱不禁风",
+        "sentence": "弱小的幼苗挺起了胸。",
+        "rhetoric": "拟人",
+        "lessonWords": [
+          "弱小"
+        ]
+      },
+      {
+        "char": "周",
+        "pinyin": "zhōu",
+        "words": [
+          "周末",
+          "四周"
+        ],
+        "reason": "记字提示，半包围结构，有四周之意。",
+        "idiom": "众所周知",
+        "sentence": "四周的山像卫士一样站着。",
+        "rhetoric": "比喻",
+        "lessonWords": [
+          "周末"
+        ]
+      },
+      {
+        "char": "末",
+        "pinyin": "mò",
+        "words": [
+          "周末",
+          "末尾"
+        ],
+        "reason": "木的上端加一横，指树梢、末端。",
+        "idiom": null,
+        "sentence": "周末像一颗甜甜的糖。",
+        "rhetoric": "比喻",
+        "lessonWords": [
+          "周末"
+        ]
+      },
+      {
+        "char": "母",
+        "pinyin": "mǔ",
+        "words": [
+          "母亲",
+          "父母"
+        ],
+        "reason": "古文字像母亲的形象。",
+        "idiom": null,
+        "sentence": "母亲是照亮我的灯。",
+        "rhetoric": "比喻",
+        "lessonWords": [
+          "父母"
+        ]
+      },
+      {
+        "char": "吸",
+        "pinyin": "xī",
+        "words": [
+          "吸引",
+          "呼吸"
+        ],
+        "reason": "口表意，及表声，指吸入。",
+        "idiom": null,
+        "sentence": "小草一边呼吸，一边伸懒腰。",
+        "rhetoric": "拟人",
+        "lessonWords": [
+          "吸引"
+        ]
+      },
+      {
+        "char": "芬",
+        "pinyin": "fēn",
+        "words": [
+          "芬芳",
+          "清芬"
+        ],
+        "reason": "艹表意，分表声，与香气有关。",
+        "idiom": "芬芳馥郁",
+        "sentence": "芬芳像信一样，飘进窗口。",
+        "rhetoric": "比喻",
+        "lessonWords": [
+          "芬芳"
+        ]
+      },
+      {
+        "char": "芳",
+        "pinyin": "fɑ̄ng",
+        "words": [
+          "芳香",
+          "芬芳"
+        ],
+        "reason": "艹表意，方表声，指香气。",
+        "idiom": "芬芳馥郁",
+        "sentence": "芳香牵着我走向花园。",
+        "rhetoric": "拟人",
+        "lessonWords": [
+          "芬芳"
+        ]
+      },
+      {
+        "char": "递",
+        "pinyin": "dì",
+        "words": [
+          "传递",
+          "递给"
+        ],
+        "reason": "辶表意，弟表声，指传送。",
+        "idiom": null,
+        "sentence": "传递的爱心是一束暖光。",
+        "rhetoric": "比喻",
+        "lessonWords": [
+          "递给"
+        ]
+      },
+      {
+        "char": "勇",
+        "pinyin": "yǒng",
+        "words": [
+          "勇敢",
+          "勇气"
+        ],
+        "reason": "力表意，甬表声，指有胆量、有力量。",
+        "idiom": "勇往直前",
+        "sentence": "勇气是一把打开困难的钥匙。",
+        "rhetoric": "比喻",
+        "lessonWords": [
+          "勇敢"
+        ]
+      },
+      {
+        "char": "敢",
+        "pinyin": "gɑ̌n",
+        "words": [
+          "敢于",
+          "勇敢"
+        ],
+        "reason": "记字提示，右边攵，表示有胆量去做。",
+        "idiom": "敢作敢当",
+        "sentence": "勇敢的孩子像挺立的小树。",
+        "rhetoric": "比喻",
+        "lessonWords": [
+          "勇敢"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "lower-g2",
+    "title": "语文园地二",
+    "unit": 2,
+    "cards": [
+      {
+        "char": "程",
+        "pinyin": "chéng",
+        "words": [
+          "路程",
+          "工程"
+        ],
+        "reason": "禾表意，呈表声，今常指路程。",
+        "idiom": null,
+        "sentence": "路程像一条长长的丝带。",
+        "rhetoric": "比喻",
+        "lessonWords": [
+          "工程"
+        ]
+      },
+      {
+        "char": "术",
+        "pinyin": "shù",
+        "words": [
+          "美术",
+          "手术"
+        ],
+        "reason": "记字提示，木的右上方多一点，指技艺。",
+        "idiom": null,
+        "sentence": "美术给想象插上了翅膀。",
+        "rhetoric": "拟人",
+        "lessonWords": [
+          "魔术师"
+        ]
+      },
+      {
+        "char": "服",
+        "pinyin": "fú",
+        "words": [
+          "衣服",
+          "服务"
+        ],
+        "reason": "记字提示，左边是月，今常指衣服。",
+        "idiom": null,
+        "sentence": "衣服在风中招手。",
+        "rhetoric": "拟人",
+        "lessonWords": [
+          "服务"
+        ]
+      },
+      {
+        "char": "务",
+        "pinyin": "wù",
+        "words": [
+          "家务",
+          "任务"
+        ],
+        "reason": "记字提示，上夂下力，与做事有关。",
+        "idiom": null,
+        "sentence": "做家务的小手像忙碌的蜜蜂。",
+        "rhetoric": "比喻",
+        "lessonWords": [
+          "服务"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "lower-s1",
+    "title": "识字1 神州谣",
+    "unit": 3,
+    "cards": [
+      {
+        "char": "神",
+        "pinyin": "shén",
+        "words": [
+          "神州",
+          "神奇"
+        ],
+        "reason": "礻表意，申表声。",
+        "idiom": "神通广大",
+        "sentence": "神奇的云朵像一匹小白马。",
+        "rhetoric": "比喻",
+        "lessonWords": [
+          "神州"
+        ]
+      },
+      {
+        "char": "州",
+        "pinyin": "zhōu",
+        "words": [
+          "神州",
+          "九州"
+        ],
+        "reason": "古文字像水中的陆地，后来用于地名。",
+        "idiom": null,
+        "sentence": "神州像一幅壮美的画。",
+        "rhetoric": "比喻",
+        "lessonWords": [
+          "神州"
+        ]
+      },
+      {
+        "char": "华",
+        "pinyin": "huɑ́",
+        "words": [
+          "中华",
+          "年华"
+        ],
+        "reason": "记字提示，上化下十，今可指中华。",
+        "idiom": null,
+        "sentence": "年华像流水，悄悄向前走。",
+        "rhetoric": "比喻",
+        "lessonWords": [
+          "中华"
+        ]
+      },
+      {
+        "char": "各",
+        "pinyin": "gè",
+        "words": [
+          "各自",
+          "各种"
+        ],
+        "reason": "记字提示，上夂下口，有各自之意。",
+        "idiom": "各显神通",
+        "sentence": "各种鲜花在争着笑。",
+        "rhetoric": "拟人",
+        "lessonWords": [
+          "各民族"
+        ]
+      },
+      {
+        "char": "族",
+        "pinyin": "zú",
+        "words": [
+          "民族",
+          "家族"
+        ],
+        "reason": "记字提示，右下是矢，可指有共同联系的人群。",
+        "idiom": null,
+        "sentence": "各民族像石榴籽一样紧紧相依。",
+        "rhetoric": "比喻",
+        "lessonWords": [
+          "民族"
+        ]
+      },
+      {
+        "char": "情",
+        "pinyin": "qíng",
+        "words": [
+          "心情",
+          "友情"
+        ],
+        "reason": "忄表意，青表声，与感情有关。",
+        "idiom": "诗情画意",
+        "sentence": "友情像阳光一样暖。",
+        "rhetoric": "比喻",
+        "lessonWords": [
+          "情谊"
+        ]
+      },
+      {
+        "char": "谊",
+        "pinyin": "yì",
+        "words": [
+          "友谊",
+          "情谊"
+        ],
+        "reason": "讠表意，宜表声，今常指交情。",
+        "idiom": "深情厚谊",
+        "sentence": "友谊是一座连心的桥。",
+        "rhetoric": "比喻",
+        "lessonWords": [
+          "情谊"
+        ]
+      },
+      {
+        "char": "齐",
+        "pinyin": "qí",
+        "words": [
+          "整齐",
+          "齐心"
+        ],
+        "reason": "古文字像整齐的禾穗，有整齐之意。",
+        "idiom": "参差不齐",
+        "sentence": "整齐的树木像列队的士兵。",
+        "rhetoric": "比喻",
+        "lessonWords": [
+          "齐奋发"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "lower-s2",
+    "title": "识字2 传统节日",
+    "unit": 3,
+    "cards": [
+      {
+        "char": "传",
+        "pinyin": "chuɑ́n",
+        "words": [
+          "传统",
+          "传说"
+        ],
+        "reason": "亻表意，专表声，有传递之意。",
+        "idiom": "代代相传",
+        "sentence": "传说给想象插上翅膀。",
+        "rhetoric": "拟人",
+        "lessonWords": [
+          "传统"
+        ]
+      },
+      {
+        "char": "统",
+        "pinyin": "tǒng",
+        "words": [
+          "统一",
+          "传统"
+        ],
+        "reason": "纟表意，充表声，原与丝的头绪有关。",
+        "idiom": null,
+        "sentence": "传统节日像一串闪亮的珍珠。",
+        "rhetoric": "比喻",
+        "lessonWords": [
+          "传统"
+        ]
+      },
+      {
+        "char": "贴",
+        "pinyin": "tiē",
+        "words": [
+          "贴画",
+          "张贴"
+        ],
+        "reason": "贝表意，占表声，今有粘附之意。",
+        "idiom": null,
+        "sentence": "贴画里的太阳朝我笑。",
+        "rhetoric": "拟人",
+        "lessonWords": [
+          "贴窗花"
+        ]
+      },
+      {
+        "char": "街",
+        "pinyin": "jiē",
+        "words": [
+          "街道",
+          "大街"
+        ],
+        "reason": "行表意，圭表声，是通行的道路。",
+        "idiom": "街头巷尾",
+        "sentence": "街道像一条长长的带子。",
+        "rhetoric": "比喻",
+        "lessonWords": [
+          "大街"
+        ]
+      },
+      {
+        "char": "扫",
+        "pinyin": "sɑ̌o",
+        "words": [
+          "扫地",
+          "扫帚"
+        ],
+        "reason": "扌表意，与手的动作有关。",
+        "idiom": "一扫而空",
+        "sentence": "扫帚在地上跳舞。",
+        "rhetoric": "拟人",
+        "lessonWords": [
+          "祭扫"
+        ]
+      },
+      {
+        "char": "龙",
+        "pinyin": "lóng",
+        "words": [
+          "龙舟",
+          "巨龙"
+        ],
+        "reason": "古文字描画想象中的神兽。",
+        "idiom": "龙飞凤舞",
+        "sentence": "龙舟像箭一样冲向前方。",
+        "rhetoric": "比喻",
+        "lessonWords": [
+          "龙舟"
+        ]
+      },
+      {
+        "char": "艾",
+        "pinyin": "ɑ̀i",
+        "words": [
+          "艾草",
+          "艾叶"
+        ],
+        "reason": "艹提示植物，下面是乂。",
+        "idiom": null,
+        "sentence": "艾草向路人点头。",
+        "rhetoric": "拟人",
+        "lessonWords": [
+          "艾香"
+        ]
+      },
+      {
+        "char": "全",
+        "pinyin": "quɑ́n",
+        "words": [
+          "全家",
+          "安全"
+        ],
+        "reason": "记字提示，上人下王，有完整之意。",
+        "idiom": "全心全意",
+        "sentence": "全家的笑声像铃铛一样响。",
+        "rhetoric": "比喻",
+        "lessonWords": [
+          "全家"
+        ]
+      },
+      {
+        "char": "团",
+        "pinyin": "tuɑ́n",
+        "words": [
+          "团圆",
+          "团结"
+        ],
+        "reason": "囗表意，才表声，表示聚拢。",
+        "idiom": "团结一致",
+        "sentence": "团圆的笑脸像盛开的花。",
+        "rhetoric": "比喻",
+        "lessonWords": [
+          "团圆"
+        ]
+      },
+      {
+        "char": "真",
+        "pinyin": "zhēn",
+        "words": [
+          "认真",
+          "真心"
+        ],
+        "reason": "记字提示，中间有三横，表示真实。",
+        "idiom": "真心实意",
+        "sentence": "真心像金子一样珍贵。",
+        "rhetoric": "比喻",
+        "lessonWords": [
+          "真热闹"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "lower-s3",
+    "title": "识字3 “贝”的故事",
+    "unit": 3,
+    "cards": [
+      {
+        "char": "甲",
+        "pinyin": "jiɑ̌",
+        "words": [
+          "甲骨文",
+          "指甲"
+        ],
+        "reason": "古文字像甲壳，今也用于排序。",
+        "idiom": "丢盔弃甲",
+        "sentence": "指甲像小小的贝壳。",
+        "rhetoric": "比喻",
+        "lessonWords": [
+          "甲骨文"
+        ]
+      },
+      {
+        "char": "骨",
+        "pinyin": "gǔ",
+        "words": [
+          "骨头",
+          "骨气"
+        ],
+        "reason": "古文字像相连的骨头。",
+        "idiom": "刻骨铭心",
+        "sentence": "云朵像小狗爱啃的骨头。",
+        "rhetoric": "比喻",
+        "lessonWords": [
+          "甲骨文"
+        ]
+      },
+      {
+        "char": "觉",
+        "pinyin": "jué",
+        "words": [
+          "觉得",
+          "感觉"
+        ],
+        "reason": "记字提示，下面是见，可指感知。",
+        "idiom": null,
+        "sentence": "我觉得月亮像小船。",
+        "rhetoric": "比喻",
+        "lessonWords": [
+          "觉得"
+        ]
+      },
+      {
+        "char": "品",
+        "pinyin": "pǐn",
+        "words": [
+          "物品",
+          "食品"
+        ],
+        "reason": "三个口相叠，可表示种类、品质。",
+        "idiom": "品学兼优",
+        "sentence": "食品店里的面包像小枕头。",
+        "rhetoric": "比喻",
+        "lessonWords": [
+          "饰品"
+        ]
+      },
+      {
+        "char": "钱",
+        "pinyin": "qiɑ́n",
+        "words": [
+          "钱币",
+          "零钱"
+        ],
+        "reason": "钅表意，戋表声，今常指货币。",
+        "idiom": "一钱不值",
+        "sentence": "零钱叮当唱起歌。",
+        "rhetoric": "拟人",
+        "lessonWords": [
+          "钱币",
+          "钱财"
+        ]
+      },
+      {
+        "char": "币",
+        "pinyin": "bì",
+        "words": [
+          "硬币",
+          "钱币"
+        ],
+        "reason": "记字提示，第一笔是撇，下面是巾。",
+        "idiom": null,
+        "sentence": "硬币像小小的圆月亮。",
+        "rhetoric": "比喻",
+        "lessonWords": [
+          "钱币",
+          "硬币"
+        ]
+      },
+      {
+        "char": "与",
+        "pinyin": "yǔ",
+        "words": [
+          "与其",
+          "参与"
+        ],
+        "reason": "记字提示，三笔写成，能表示和、跟。",
+        "idiom": null,
+        "sentence": "参与劳动，难道不快乐吗？",
+        "rhetoric": "反问",
+        "lessonWords": [
+          "与"
+        ]
+      },
+      {
+        "char": "财",
+        "pinyin": "cɑ́i",
+        "words": [
+          "财富",
+          "钱财"
+        ],
+        "reason": "贝表意，才表声，与钱财有关。",
+        "idiom": "财源广进",
+        "sentence": "知识是珍贵的财富。",
+        "rhetoric": "比喻",
+        "lessonWords": [
+          "钱财"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "lower-s4",
+    "title": "识字4 中国美食",
+    "unit": 3,
+    "cards": [
+      {
+        "char": "食",
+        "pinyin": "shí",
+        "words": [
+          "美食",
+          "食物"
+        ],
+        "reason": "古文字与盛放食物的器皿有关。",
+        "idiom": "丰衣足食",
+        "sentence": "美食的香味勾住了我的脚步。",
+        "rhetoric": "拟人",
+        "lessonWords": [
+          "美食"
+        ]
+      },
+      {
+        "char": "茄",
+        "pinyin": "qié",
+        "words": [
+          "茄子",
+          "番茄"
+        ],
+        "reason": "艹表意，加表声，是一种蔬菜。",
+        "idiom": null,
+        "sentence": "茄子穿上了紫色外衣。",
+        "rhetoric": "拟人",
+        "lessonWords": [
+          "茄子"
+        ]
+      },
+      {
+        "char": "烤",
+        "pinyin": "kɑ̌o",
+        "words": [
+          "烤鸭",
+          "烤火"
+        ],
+        "reason": "火表意，考表声，指用火加热。",
+        "idiom": null,
+        "sentence": "烤鸭披着金黄的外衣。",
+        "rhetoric": "拟人",
+        "lessonWords": [
+          "烤鸭"
+        ]
+      },
+      {
+        "char": "鸭",
+        "pinyin": "yɑ̄",
+        "words": [
+          "鸭子",
+          "野鸭"
+        ],
+        "reason": "鸟表意，甲表声，是一种鸟。",
+        "idiom": null,
+        "sentence": "鸭子摇着小船似的身子。",
+        "rhetoric": "比喻",
+        "lessonWords": [
+          "烤鸭"
+        ]
+      },
+      {
+        "char": "煮",
+        "pinyin": "zhǔ",
+        "words": [
+          "煮饭",
+          "煮面"
+        ],
+        "reason": "灬表意，者表声，指用水加热食物。",
+        "idiom": null,
+        "sentence": "煮面的锅咕嘟咕嘟唱着歌。",
+        "rhetoric": "拟人",
+        "lessonWords": [
+          "水煮鱼"
+        ]
+      },
+      {
+        "char": "鸡",
+        "pinyin": "jī",
+        "words": [
+          "公鸡",
+          "小鸡"
+        ],
+        "reason": "鸟表意，左又右鸟。",
+        "idiom": "闻鸡起舞",
+        "sentence": "公鸡是清晨的小闹钟。",
+        "rhetoric": "比喻",
+        "lessonWords": [
+          "鸡"
+        ]
+      },
+      {
+        "char": "蛋",
+        "pinyin": "dɑ̀n",
+        "words": [
+          "鸡蛋",
+          "蛋壳"
+        ],
+        "reason": "虫表意，疋表声，今指鸟类等产的卵。",
+        "idiom": null,
+        "sentence": "蛋壳是小鸡的第一间房。",
+        "rhetoric": "比喻",
+        "lessonWords": [
+          "蛋炒饭"
+        ]
+      },
+      {
+        "char": "饭",
+        "pinyin": "fɑ̀n",
+        "words": [
+          "米饭",
+          "吃饭"
+        ],
+        "reason": "饣表意，反表声，与食物有关。",
+        "idiom": "粗茶淡饭",
+        "sentence": "米饭像一粒粒白珍珠。",
+        "rhetoric": "比喻",
+        "lessonWords": [
+          "蛋炒饭"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "lower-g3",
+    "title": "语文园地三",
+    "unit": 3,
+    "cards": [
+      {
+        "char": "辣",
+        "pinyin": "lɑ̀",
+        "words": [
+          "辣椒",
+          "辣味"
+        ],
+        "reason": "辛表意，束表声，指刺激的味道。",
+        "idiom": null,
+        "sentence": "辣椒像一盏红灯笼。",
+        "rhetoric": "比喻",
+        "lessonWords": [
+          "辣乎乎"
+        ]
+      },
+      {
+        "char": "乎",
+        "pinyin": "hū",
+        "words": [
+          "在乎",
+          "似乎"
+        ],
+        "reason": "记字提示，最后一笔是弯钩。",
+        "idiom": null,
+        "sentence": "月亮似乎在对我笑。",
+        "rhetoric": "拟人",
+        "lessonWords": [
+          "辣乎乎"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "lower-r8",
+    "title": "第8课 彩色的梦",
+    "unit": 4,
+    "cards": [
+      {
+        "char": "梦",
+        "pinyin": "mèng",
+        "words": [
+          "梦想",
+          "做梦"
+        ],
+        "reason": "记字提示，上林下夕，与睡眠中的想象有关。",
+        "idiom": "梦寐以求",
+        "sentence": "梦想是一双翅膀。",
+        "rhetoric": "比喻",
+        "lessonWords": [
+          "彩色的梦"
+        ]
+      },
+      {
+        "char": "硬",
+        "pinyin": "yìng",
+        "words": [
+          "坚硬",
+          "硬币"
+        ],
+        "reason": "石表意，更表声，指坚实。",
+        "idiom": null,
+        "sentence": "坚硬的石头像铁一样。",
+        "rhetoric": "比喻",
+        "lessonWords": [
+          "硬"
+        ]
+      },
+      {
+        "char": "铅",
+        "pinyin": "qiɑ̄n",
+        "words": [
+          "铅笔",
+          "铅笔盒"
+        ],
+        "reason": "钅表意，右边表声，原指一种金属。",
+        "idiom": null,
+        "sentence": "铅笔在纸上跳舞。",
+        "rhetoric": "拟人",
+        "lessonWords": [
+          "铅笔盒"
+        ]
+      },
+      {
+        "char": "盒",
+        "pinyin": "hé",
+        "words": [
+          "盒子",
+          "纸盒"
+        ],
+        "reason": "皿表意，合表声，是盛物的器具。",
+        "idiom": null,
+        "sentence": "盒子张开了大嘴。",
+        "rhetoric": "拟人",
+        "lessonWords": [
+          "铅笔盒"
+        ]
+      },
+      {
+        "char": "森",
+        "pinyin": "sēn",
+        "words": [
+          "森林",
+          "阴森"
+        ],
+        "reason": "三个木，表示树木多。",
+        "idiom": null,
+        "sentence": "森林是一把绿色的大伞。",
+        "rhetoric": "比喻",
+        "lessonWords": [
+          "森林"
+        ]
+      },
+      {
+        "char": "结",
+        "pinyin": "jiē",
+        "words": [
+          "结果",
+          "结实"
+        ],
+        "reason": "纟表意，吉表声，原指打结。",
+        "idiom": "团结一致",
+        "sentence": "结实的大树像卫士。",
+        "rhetoric": "比喻",
+        "lessonWords": [
+          "结一个"
+        ]
+      },
+      {
+        "char": "苹",
+        "pinyin": "píng",
+        "words": [
+          "苹果",
+          "苹果树"
+        ],
+        "reason": "艹表意，平表声，今用于苹果。",
+        "idiom": null,
+        "sentence": "苹果像妹妹的红脸蛋。",
+        "rhetoric": "比喻",
+        "lessonWords": [
+          "苹果"
+        ]
+      },
+      {
+        "char": "精",
+        "pinyin": "jīng",
+        "words": [
+          "精神",
+          "精灵"
+        ],
+        "reason": "米表意，青表声，有细致之意。",
+        "idiom": "精益求精",
+        "sentence": "精灵似的萤火虫飞来了。",
+        "rhetoric": "比喻",
+        "lessonWords": [
+          "精灵"
+        ]
+      },
+      {
+        "char": "灵",
+        "pinyin": "líng",
+        "words": [
+          "灵巧",
+          "心灵"
+        ],
+        "reason": "记字提示，上彐下火，今有灵巧之意。",
+        "idiom": "心灵手巧",
+        "sentence": "心灵是一座小花园。",
+        "rhetoric": "比喻",
+        "lessonWords": [
+          "精灵"
+        ]
+      },
+      {
+        "char": "流",
+        "pinyin": "liú",
+        "words": [
+          "流水",
+          "流动"
+        ],
+        "reason": "氵表意，与水流有关。",
+        "idiom": "汗流浃背",
+        "sentence": "流水一路唱着歌。",
+        "rhetoric": "拟人",
+        "lessonWords": [
+          "流动"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "lower-r9",
+    "title": "第9课 一匹出色的马",
+    "unit": 4,
+    "cards": [
+      {
+        "char": "匹",
+        "pinyin": "pǐ",
+        "words": [
+          "一匹",
+          "布匹"
+        ],
+        "reason": "记字提示，半包围结构，可作量词。",
+        "idiom": "单枪匹马",
+        "sentence": "布匹像长长的彩虹。",
+        "rhetoric": "比喻",
+        "lessonWords": [
+          "一匹"
+        ]
+      },
+      {
+        "char": "妹",
+        "pinyin": "mèi",
+        "words": [
+          "妹妹",
+          "姐妹"
+        ],
+        "reason": "女表意，未表声。",
+        "idiom": null,
+        "sentence": "妹妹的笑声像银铃。",
+        "rhetoric": "比喻",
+        "lessonWords": [
+          "妹妹"
+        ]
+      },
+      {
+        "char": "波",
+        "pinyin": "bō",
+        "words": [
+          "波纹",
+          "波浪"
+        ],
+        "reason": "氵表意，皮表声，指水面起伏。",
+        "idiom": "波光粼粼",
+        "sentence": "波浪牵着手跑向岸边。",
+        "rhetoric": "拟人",
+        "lessonWords": [
+          "波纹"
+        ]
+      },
+      {
+        "char": "纹",
+        "pinyin": "wén",
+        "words": [
+          "花纹",
+          "波纹"
+        ],
+        "reason": "纟表意，文表声，指线条形成的纹路。",
+        "idiom": null,
+        "sentence": "波纹像一圈圈细线。",
+        "rhetoric": "比喻",
+        "lessonWords": [
+          "波纹"
+        ]
+      },
+      {
+        "char": "恋",
+        "pinyin": "liɑ̀n",
+        "words": [
+          "留恋",
+          "恋家"
+        ],
+        "reason": "心表意，亦表声，与留恋的心情有关。",
+        "idiom": "恋恋不舍",
+        "sentence": "留恋像细线，牵着我的心。",
+        "rhetoric": "比喻",
+        "lessonWords": [
+          "恋恋不舍"
+        ]
+      },
+      {
+        "char": "舍",
+        "pinyin": "shě",
+        "words": [
+          "舍得",
+          "舍弃"
+        ],
+        "reason": "记字提示，上人下舌，有舍弃之意。",
+        "idiom": "恋恋不舍",
+        "sentence": "谁舍得摘下小花的笑脸呢？",
+        "rhetoric": "反问",
+        "lessonWords": [
+          "恋恋不舍"
+        ]
+      },
+      {
+        "char": "求",
+        "pinyin": "qiú",
+        "words": [
+          "请求",
+          "要求"
+        ],
+        "reason": "记字提示，中间是竖钩，今常指寻求。",
+        "idiom": "实事求是",
+        "sentence": "小狗摇尾巴，请求我陪它玩。",
+        "rhetoric": "拟人",
+        "lessonWords": [
+          "求"
+        ]
+      },
+      {
+        "char": "奔",
+        "pinyin": "bēn",
+        "words": [
+          "奔跑",
+          "奔向"
+        ],
+        "reason": "大、卉组合，古文字与快跑有关。",
+        "idiom": "奔走相告",
+        "sentence": "小马像风一样奔跑。",
+        "rhetoric": "比喻",
+        "lessonWords": [
+          "奔向"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "lower-r10",
+    "title": "第10课 枫树上的喜鹊",
+    "unit": 4,
+    "cards": [
+      {
+        "char": "旁",
+        "pinyin": "pɑ́ng",
+        "words": [
+          "旁边",
+          "身旁"
+        ],
+        "reason": "记字提示，下边是方，指侧边。",
+        "idiom": "旁若无人",
+        "sentence": "身旁的大树撑开了绿伞。",
+        "rhetoric": "拟人",
+        "lessonWords": [
+          "渡口旁"
+        ]
+      },
+      {
+        "char": "阿",
+        "pinyin": "ɑ̄",
+        "words": [
+          "阿姨",
+          "阿爸"
+        ],
+        "reason": "阝表意，可表声，今也作称呼的前缀。",
+        "idiom": null,
+        "sentence": "阿姨的笑容像阳光。",
+        "rhetoric": "比喻",
+        "lessonWords": [
+          "阿姨"
+        ]
+      },
+      {
+        "char": "姨",
+        "pinyin": "yí",
+        "words": [
+          "阿姨",
+          "姨妈"
+        ],
+        "reason": "女表意，夷表声，是亲属称呼。",
+        "idiom": null,
+        "sentence": "姨妈像蜜蜂一样忙。",
+        "rhetoric": "比喻",
+        "lessonWords": [
+          "阿姨"
+        ]
+      },
+      {
+        "char": "弟",
+        "pinyin": "dì",
+        "words": [
+          "弟弟",
+          "兄弟"
+        ],
+        "reason": "古文字像绕在线轴上的绳，后用于兄弟次序。",
+        "idiom": "兄友弟恭",
+        "sentence": "弟弟像小兔子一样蹦跳。",
+        "rhetoric": "比喻",
+        "lessonWords": [
+          "弟弟"
+        ]
+      },
+      {
+        "char": "便",
+        "pinyin": "biɑ̀n",
+        "words": [
+          "方便",
+          "便利"
+        ],
+        "reason": "亻表意，更表声，有便利之意。",
+        "idiom": null,
+        "sentence": "便利的公交车是城市的双腿。",
+        "rhetoric": "比喻",
+        "lessonWords": [
+          "便"
+        ]
+      },
+      {
+        "char": "教",
+        "pinyin": "jiɑ̄o",
+        "words": [
+          "教书",
+          "教给"
+        ],
+        "reason": "攵表意，孝表声，与教导有关。",
+        "idiom": "因材施教",
+        "sentence": "春风教给小草一支舞。",
+        "rhetoric": "拟人",
+        "lessonWords": [
+          "教"
+        ]
+      },
+      {
+        "char": "拼",
+        "pinyin": "pīn",
+        "words": [
+          "拼音",
+          "拼图"
+        ],
+        "reason": "扌表意，并表声，有合在一起之意。",
+        "idiom": "七拼八凑",
+        "sentence": "拼图像一扇彩色的窗。",
+        "rhetoric": "比喻",
+        "lessonWords": [
+          "拼音"
+        ]
+      },
+      {
+        "char": "音",
+        "pinyin": "yīn",
+        "words": [
+          "声音",
+          "音乐"
+        ],
+        "reason": "古文字与声音有关，上立下日。",
+        "idiom": null,
+        "sentence": "音乐像清泉流进心里。",
+        "rhetoric": "比喻",
+        "lessonWords": [
+          "拼音"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "lower-g4",
+    "title": "语文园地四",
+    "unit": 4,
+    "cards": [
+      {
+        "char": "坦",
+        "pinyin": "tɑ̌n",
+        "words": [
+          "坦克",
+          "平坦"
+        ],
+        "reason": "土表意，旦表声，有平坦之意。",
+        "idiom": null,
+        "sentence": "坦克像钢铁巨兽。",
+        "rhetoric": "比喻",
+        "lessonWords": [
+          "坦克"
+        ]
+      },
+      {
+        "char": "克",
+        "pinyin": "kè",
+        "words": [
+          "克服",
+          "千克"
+        ],
+        "reason": "记字提示，上十下兄，有战胜之意。",
+        "idiom": "攻无不克",
+        "sentence": "克服困难，就是翻过一座山。",
+        "rhetoric": "比喻",
+        "lessonWords": [
+          "坦克"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "lower-r11",
+    "title": "第11课 寓言二则",
+    "unit": 5,
+    "cards": [
+      {
+        "char": "亡",
+        "pinyin": "wɑ́ng",
+        "words": [
+          "死亡",
+          "亡羊补牢"
+        ],
+        "reason": "记字提示，最后一笔是竖折，有失去之意。",
+        "idiom": "亡羊补牢",
+        "sentence": "亡羊补牢，难道不比继续丢羊好吗？",
+        "rhetoric": "反问",
+        "lessonWords": [
+          "亡羊补牢"
+        ]
+      },
+      {
+        "char": "补",
+        "pinyin": "bǔ",
+        "words": [
+          "补上",
+          "补衣"
+        ],
+        "reason": "衤表意，卜表声，原指修补衣服。",
+        "idiom": "亡羊补牢",
+        "sentence": "妈妈补上了衣服上的小嘴巴。",
+        "rhetoric": "拟人",
+        "lessonWords": [
+          "亡羊补牢"
+        ]
+      },
+      {
+        "char": "牢",
+        "pinyin": "lɑ́o",
+        "words": [
+          "牢固",
+          "牢房"
+        ],
+        "reason": "宀与牛组合，古时指关牲畜的圈。",
+        "idiom": "亡羊补牢",
+        "sentence": "牢固的根像手一样抓住泥土。",
+        "rhetoric": "比喻",
+        "lessonWords": [
+          "亡羊补牢"
+        ]
+      },
+      {
+        "char": "劝",
+        "pinyin": "quɑ̀n",
+        "words": [
+          "劝告",
+          "劝说"
+        ],
+        "reason": "力提示出力，今指劝说。",
+        "idiom": null,
+        "sentence": "春风劝说花儿快快醒来。",
+        "rhetoric": "拟人",
+        "lessonWords": [
+          "劝告"
+        ]
+      },
+      {
+        "char": "丢",
+        "pinyin": "diū",
+        "words": [
+          "丢失",
+          "丢掉"
+        ],
+        "reason": "记字提示，撇加去，有丢失之意。",
+        "idiom": "丢盔弃甲",
+        "sentence": "谁愿意丢掉自己的好习惯呢？",
+        "rhetoric": "反问",
+        "lessonWords": [
+          "丢了"
+        ]
+      },
+      {
+        "char": "助",
+        "pinyin": "zhù",
+        "words": [
+          "帮助",
+          "助手"
+        ],
+        "reason": "力表意，且表声，指帮助。",
+        "idiom": "助人为乐",
+        "sentence": "帮助是一束温暖的光。",
+        "rhetoric": "比喻",
+        "lessonWords": [
+          "揠苗助长"
+        ]
+      },
+      {
+        "char": "坏",
+        "pinyin": "huɑ̀i",
+        "words": [
+          "坏事",
+          "坏人"
+        ],
+        "reason": "土表意，不表声，有破损之意。",
+        "idiom": "气急败坏",
+        "sentence": "坏事像乌云，遮住好心情。",
+        "rhetoric": "比喻",
+        "lessonWords": [
+          "累坏"
+        ]
+      },
+      {
+        "char": "死",
+        "pinyin": "sǐ",
+        "words": [
+          "死亡",
+          "死心"
+        ],
+        "reason": "歹提示死亡，右边是匕。",
+        "idiom": "死里逃生",
+        "sentence": "死亡像一盏灯熄灭了。",
+        "rhetoric": "比喻",
+        "lessonWords": [
+          "枯死"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "lower-r12",
+    "title": "第12课 画杨桃",
+    "unit": 5,
+    "cards": [
+      {
+        "char": "室",
+        "pinyin": "shì",
+        "words": [
+          "教室",
+          "室内"
+        ],
+        "reason": "宀表意，至表声，指房屋。",
+        "idiom": "登堂入室",
+        "sentence": "教室是一片知识的海洋。",
+        "rhetoric": "比喻",
+        "lessonWords": [
+          "教室"
+        ]
+      },
+      {
+        "char": "排",
+        "pinyin": "pɑ́i",
+        "words": [
+          "排队",
+          "排列"
+        ],
+        "reason": "扌表意，非表声，今常指依次排列。",
+        "idiom": "排山倒海",
+        "sentence": "小树排队站在路边。",
+        "rhetoric": "拟人",
+        "lessonWords": [
+          "前排"
+        ]
+      },
+      {
+        "char": "而",
+        "pinyin": "ér",
+        "words": [
+          "而且",
+          "然而"
+        ],
+        "reason": "古文字像胡须，今常用于连接词语。",
+        "idiom": "满载而归",
+        "sentence": "花儿很小，然而香气长了翅膀。",
+        "rhetoric": "拟人",
+        "lessonWords": [
+          "而"
+        ]
+      },
+      {
+        "char": "实",
+        "pinyin": "shí",
+        "words": [
+          "诚实",
+          "果实"
+        ],
+        "reason": "记字提示，宀下面是头，有真实之意。",
+        "idiom": "实事求是",
+        "sentence": "果实像小灯笼挂在树上。",
+        "rhetoric": "比喻",
+        "lessonWords": [
+          "老老实实"
+        ]
+      },
+      {
+        "char": "候",
+        "pinyin": "hòu",
+        "words": [
+          "时候",
+          "等候"
+        ],
+        "reason": "亻表意，右部表声，有等候之意。",
+        "idiom": null,
+        "sentence": "等候的时间像蜗牛一样慢。",
+        "rhetoric": "比喻",
+        "lessonWords": [
+          "时候"
+        ]
+      },
+      {
+        "char": "班",
+        "pinyin": "bɑ̄n",
+        "words": [
+          "班级",
+          "上班"
+        ],
+        "reason": "记字提示，中间一撇，左右形状相似。",
+        "idiom": null,
+        "sentence": "班级是温暖的大家庭。",
+        "rhetoric": "比喻",
+        "lessonWords": [
+          "班里"
+        ]
+      },
+      {
+        "char": "哈",
+        "pinyin": "hɑ̄",
+        "words": [
+          "哈哈",
+          "哈欠"
+        ],
+        "reason": "口表意，合表声，常用来表示笑声。",
+        "idiom": null,
+        "sentence": "弟弟打哈欠，嘴巴像个小山洞。",
+        "rhetoric": "比喻",
+        "lessonWords": [
+          "哈哈大笑"
+        ]
+      },
+      {
+        "char": "举",
+        "pinyin": "jǔ",
+        "words": [
+          "举手",
+          "举起"
+        ],
+        "reason": "记字提示，上下结构，有抬起之意。",
+        "idiom": null,
+        "sentence": "小树举起了绿色的小手。",
+        "rhetoric": "拟人",
+        "lessonWords": [
+          "举起"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "lower-r13",
+    "title": "第13课 小马过河",
+    "unit": 5,
+    "cards": [
+      {
+        "char": "愿",
+        "pinyin": "yuɑ̀n",
+        "words": [
+          "愿望",
+          "心愿"
+        ],
+        "reason": "心表意，原表声，与心愿有关。",
+        "idiom": "如愿以偿",
+        "sentence": "愿望像星星一样闪亮。",
+        "rhetoric": "比喻",
+        "lessonWords": [
+          "愿意"
+        ]
+      },
+      {
+        "char": "意",
+        "pinyin": "yì",
+        "words": [
+          "愿意",
+          "意思"
+        ],
+        "reason": "从音、心，与心里的想法有关。",
+        "idiom": "诗情画意",
+        "sentence": "谁不愿意和友善的人交朋友呢？",
+        "rhetoric": "反问",
+        "lessonWords": [
+          "愿意"
+        ]
+      },
+      {
+        "char": "麦",
+        "pinyin": "mɑ̀i",
+        "words": [
+          "麦子",
+          "麦苗"
+        ],
+        "reason": "古文字与麦类植物有关。",
+        "idiom": null,
+        "sentence": "麦苗向春风点头。",
+        "rhetoric": "拟人",
+        "lessonWords": [
+          "麦子"
+        ]
+      },
+      {
+        "char": "伯",
+        "pinyin": "bó",
+        "words": [
+          "伯伯",
+          "大伯"
+        ],
+        "reason": "亻表意，白表声，是亲属称呼。",
+        "idiom": null,
+        "sentence": "伯伯的手像树皮一样粗糙。",
+        "rhetoric": "比喻",
+        "lessonWords": [
+          "伯伯"
+        ]
+      },
+      {
+        "char": "刻",
+        "pinyin": "kè",
+        "words": [
+          "立刻",
+          "时刻"
+        ],
+        "reason": "刂表意，亥表声，原指雕刻。",
+        "idiom": "刻骨铭心",
+        "sentence": "听见铃声，我立刻像箭一样跑去。",
+        "rhetoric": "比喻",
+        "lessonWords": [
+          "立刻"
+        ]
+      },
+      {
+        "char": "突",
+        "pinyin": "tū",
+        "words": [
+          "突然",
+          "突出"
+        ],
+        "reason": "从穴、犬，原与从洞穴中冲出有关。",
+        "idiom": "突如其来",
+        "sentence": "突然，雷声敲响了大鼓。",
+        "rhetoric": "拟人",
+        "lessonWords": [
+          "突然"
+        ]
+      },
+      {
+        "char": "然",
+        "pinyin": "rɑ́n",
+        "words": [
+          "然后",
+          "忽然"
+        ],
+        "reason": "灬表意，肰表声，原与燃烧有关。",
+        "idiom": "安然无恙",
+        "sentence": "忽然，太阳露出了笑脸。",
+        "rhetoric": "拟人",
+        "lessonWords": [
+          "突然"
+        ]
+      },
+      {
+        "char": "掉",
+        "pinyin": "diɑ̀o",
+        "words": [
+          "掉下",
+          "掉队"
+        ],
+        "reason": "扌表意，卓表声，有落下之意。",
+        "idiom": null,
+        "sentence": "树叶像蝴蝶一样掉下。",
+        "rhetoric": "比喻",
+        "lessonWords": [
+          "掉在"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "lower-g5",
+    "title": "语文园地五",
+    "unit": 5,
+    "cards": [
+      {
+        "char": "商",
+        "pinyin": "shɑ̄ng",
+        "words": [
+          "商店",
+          "商量"
+        ],
+        "reason": "记字提示，上下结构，今常指买卖或商量。",
+        "idiom": null,
+        "sentence": "商店的橱窗像一幅画。",
+        "rhetoric": "比喻",
+        "lessonWords": [
+          "商厦"
+        ]
+      },
+      {
+        "char": "厦",
+        "pinyin": "shɑ̀",
+        "words": [
+          "大厦",
+          "广厦"
+        ],
+        "reason": "厂表意，夏表声，指大房子。",
+        "idiom": null,
+        "sentence": "大厦像巨人一样站着。",
+        "rhetoric": "比喻",
+        "lessonWords": [
+          "商厦"
+        ]
+      },
+      {
+        "char": "洞",
+        "pinyin": "dòng",
+        "words": [
+          "山洞",
+          "洞口"
+        ],
+        "reason": "氵表意，同表声，今常指孔洞。",
+        "idiom": null,
+        "sentence": "洞口像张开的大嘴。",
+        "rhetoric": "比喻",
+        "lessonWords": [
+          "洞穴"
+        ]
+      },
+      {
+        "char": "穴",
+        "pinyin": "xué",
+        "words": [
+          "洞穴",
+          "穴位"
+        ],
+        "reason": "古文字像洞口，是洞穴的意思。",
+        "idiom": null,
+        "sentence": "洞穴是小熊的家。",
+        "rhetoric": "比喻",
+        "lessonWords": [
+          "洞穴"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "lower-r14",
+    "title": "第14课 古诗二首",
+    "unit": 6,
+    "cards": [
+      {
+        "char": "窗",
+        "pinyin": "chuɑ̄ng",
+        "words": [
+          "窗户",
+          "窗口"
+        ],
+        "reason": "穴表意，囱表声，指房屋上通光的洞口。",
+        "idiom": "窗明几净",
+        "sentence": "窗户是房子的眼睛。",
+        "rhetoric": "比喻",
+        "lessonWords": [
+          "窗"
+        ]
+      },
+      {
+        "char": "含",
+        "pinyin": "hɑ́n",
+        "words": [
+          "含着",
+          "包含"
+        ],
+        "reason": "口表意，今表声，指东西放在口中。",
+        "idiom": "含苞待放",
+        "sentence": "含着露珠的小花笑了。",
+        "rhetoric": "拟人",
+        "lessonWords": [
+          "含"
+        ]
+      },
+      {
+        "char": "岭",
+        "pinyin": "lǐng",
+        "words": [
+          "山岭",
+          "岭南"
+        ],
+        "reason": "山表意，令表声，指山岭。",
+        "idiom": "崇山峻岭",
+        "sentence": "山岭像巨龙一样起伏。",
+        "rhetoric": "比喻",
+        "lessonWords": [
+          "西岭"
+        ]
+      },
+      {
+        "char": "泊",
+        "pinyin": "bó",
+        "words": [
+          "停泊",
+          "泊船"
+        ],
+        "reason": "氵表意，白表声，有停船之意。",
+        "idiom": null,
+        "sentence": "停泊的小船睡在岸边。",
+        "rhetoric": "拟人",
+        "lessonWords": [
+          "泊"
+        ]
+      },
+      {
+        "char": "吴",
+        "pinyin": "wú",
+        "words": [
+          "姓吴",
+          "吴国"
+        ],
+        "reason": "记字提示，上口下天，常用作姓或地名。",
+        "idiom": null,
+        "sentence": "姓吴的老师像园丁一样照顾我们。",
+        "rhetoric": "比喻",
+        "lessonWords": [
+          "东吴"
+        ]
+      },
+      {
+        "char": "净",
+        "pinyin": "jìng",
+        "words": [
+          "干净",
+          "洁净"
+        ],
+        "reason": "冫表意，争表声，有清洁之意。",
+        "idiom": "窗明几净",
+        "sentence": "洁净的湖水像一面镜子。",
+        "rhetoric": "比喻",
+        "lessonWords": [
+          "净慈寺"
+        ]
+      },
+      {
+        "char": "莲",
+        "pinyin": "liɑ́n",
+        "words": [
+          "莲花",
+          "莲叶"
+        ],
+        "reason": "艹表意，连表声，是水生植物。",
+        "idiom": null,
+        "sentence": "莲叶像一把把小伞。",
+        "rhetoric": "比喻",
+        "lessonWords": [
+          "莲叶"
+        ]
+      },
+      {
+        "char": "映",
+        "pinyin": "yìng",
+        "words": [
+          "倒映",
+          "映照"
+        ],
+        "reason": "日表意，央表声，与照射有关。",
+        "idiom": "相映成趣",
+        "sentence": "倒映在水里的月亮像银盘。",
+        "rhetoric": "比喻",
+        "lessonWords": [
+          "映日"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "lower-r15",
+    "title": "第15课 雷雨",
+    "unit": 6,
+    "cards": [
+      {
+        "char": "乌",
+        "pinyin": "wū",
+        "words": [
+          "乌云",
+          "乌鸦"
+        ],
+        "reason": "古文字像鸟，与鸟相比少一点。",
+        "idiom": "爱屋及乌",
+        "sentence": "乌云像一块黑布。",
+        "rhetoric": "比喻",
+        "lessonWords": [
+          "乌云"
+        ]
+      },
+      {
+        "char": "黑",
+        "pinyin": "hēi",
+        "words": [
+          "黑色",
+          "黑夜"
+        ],
+        "reason": "记字提示，下面是灬，表示一种颜色。",
+        "idiom": "黑白分明",
+        "sentence": "黑夜给大地盖上了被子。",
+        "rhetoric": "拟人",
+        "lessonWords": [
+          "黑沉沉"
+        ]
+      },
+      {
+        "char": "沉",
+        "pinyin": "chén",
+        "words": [
+          "下沉",
+          "深沉"
+        ],
+        "reason": "氵提示与水有关，有往下落之意。",
+        "idiom": "沉鱼落雁",
+        "sentence": "落叶像小船，慢慢下沉。",
+        "rhetoric": "比喻",
+        "lessonWords": [
+          "黑沉沉"
+        ]
+      },
+      {
+        "char": "压",
+        "pinyin": "yɑ̄",
+        "words": [
+          "压住",
+          "压力"
+        ],
+        "reason": "记字提示，厂里面是土和一点。",
+        "idiom": "泰山压顶",
+        "sentence": "压力像石头一样压在心上。",
+        "rhetoric": "比喻",
+        "lessonWords": [
+          "压下来"
+        ]
+      },
+      {
+        "char": "响",
+        "pinyin": "xiɑ̌ng",
+        "words": [
+          "响声",
+          "响亮"
+        ],
+        "reason": "口表意，向表声，与声音有关。",
+        "idiom": "不同凡响",
+        "sentence": "响亮的歌声像清泉。",
+        "rhetoric": "比喻",
+        "lessonWords": [
+          "响"
+        ]
+      },
+      {
+        "char": "新",
+        "pinyin": "xīn",
+        "words": [
+          "新年",
+          "清新"
+        ],
+        "reason": "斤表意，亲表声，今指刚出现的。",
+        "idiom": "温故知新",
+        "sentence": "新年迈着欢快的脚步来了。",
+        "rhetoric": "拟人",
+        "lessonWords": [
+          "清新"
+        ]
+      },
+      {
+        "char": "迎",
+        "pinyin": "yíng",
+        "words": [
+          "欢迎",
+          "迎面"
+        ],
+        "reason": "辶提示行走，有迎接之意。",
+        "idiom": "迎难而上",
+        "sentence": "花儿点头，欢迎春天。",
+        "rhetoric": "拟人",
+        "lessonWords": [
+          "迎面"
+        ]
+      },
+      {
+        "char": "扑",
+        "pinyin": "pū",
+        "words": [
+          "扑来",
+          "扑打"
+        ],
+        "reason": "扌表意，卜表声，有向前冲之意。",
+        "idiom": "扑朔迷离",
+        "sentence": "花香像浪一样扑来。",
+        "rhetoric": "比喻",
+        "lessonWords": [
+          "扑下来"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "lower-r16",
+    "title": "第16课 要是你在野外迷了路",
+    "unit": 6,
+    "cards": [
+      {
+        "char": "指",
+        "pinyin": "zhǐ",
+        "words": [
+          "手指",
+          "指点"
+        ],
+        "reason": "扌表意，旨表声，与手有关。",
+        "idiom": "指手画脚",
+        "sentence": "手指像五个小伙伴。",
+        "rhetoric": "比喻",
+        "lessonWords": [
+          "指南针",
+          "指点"
+        ]
+      },
+      {
+        "char": "南",
+        "pinyin": "nɑ́n",
+        "words": [
+          "南方",
+          "南瓜"
+        ],
+        "reason": "记字提示，下面是冂，表示方向。",
+        "idiom": "南来北往",
+        "sentence": "南瓜像金黄的大灯笼。",
+        "rhetoric": "比喻",
+        "lessonWords": [
+          "指南针",
+          "南方"
+        ]
+      },
+      {
+        "char": "针",
+        "pinyin": "zhēn",
+        "words": [
+          "指南针",
+          "针线"
+        ],
+        "reason": "钅表意，十表声，是细长尖物。",
+        "idiom": "一针见血",
+        "sentence": "指南针是认路的小帮手。",
+        "rhetoric": "比喻",
+        "lessonWords": [
+          "指南针"
+        ]
+      },
+      {
+        "char": "帮",
+        "pinyin": "bɑ̄ng",
+        "words": [
+          "帮忙",
+          "帮助"
+        ],
+        "reason": "巾表意，邦表声，今常指帮助。",
+        "idiom": null,
+        "sentence": "帮忙的小伙伴像忙碌的小蜜蜂。",
+        "rhetoric": "比喻",
+        "lessonWords": [
+          "帮助",
+          "帮忙"
+        ]
+      },
+      {
+        "char": "忠",
+        "pinyin": "zhōng",
+        "words": [
+          "忠实",
+          "忠心"
+        ],
+        "reason": "心表意，中表声，表示忠诚。",
+        "idiom": "精忠报国",
+        "sentence": "忠实的小狗像卫士一样守门。",
+        "rhetoric": "比喻",
+        "lessonWords": [
+          "忠实"
+        ]
+      },
+      {
+        "char": "导",
+        "pinyin": "dɑ̌o",
+        "words": [
+          "向导",
+          "引导"
+        ],
+        "reason": "记字提示，上巳下寸，有引领之意。",
+        "idiom": null,
+        "sentence": "向导像灯一样照亮前路。",
+        "rhetoric": "比喻",
+        "lessonWords": [
+          "向导"
+        ]
+      },
+      {
+        "char": "永",
+        "pinyin": "yǒng",
+        "words": [
+          "永远",
+          "永久"
+        ],
+        "reason": "古文字像延长的水流，有长久之意。",
+        "idiom": "永无止境",
+        "sentence": "友谊像星星，永远闪在心里。",
+        "rhetoric": "比喻",
+        "lessonWords": [
+          "永远"
+        ]
+      },
+      {
+        "char": "夜",
+        "pinyin": "yè",
+        "words": [
+          "夜晚",
+          "黑夜"
+        ],
+        "reason": "夕表意，亦表声，与夜晚有关。",
+        "idiom": "夜以继日",
+        "sentence": "夜晚披着星星的外衣。",
+        "rhetoric": "拟人",
+        "lessonWords": [
+          "黑夜"
+        ]
+      },
+      {
+        "char": "特",
+        "pinyin": "tè",
+        "words": [
+          "特别",
+          "特点"
+        ],
+        "reason": "牜表意，寺表声，今有特别之意。",
+        "idiom": null,
+        "sentence": "这朵花像星星，特别美。",
+        "rhetoric": "比喻",
+        "lessonWords": [
+          "特别"
+        ]
+      },
+      {
+        "char": "积",
+        "pinyin": "jī",
+        "words": [
+          "积雪",
+          "积木"
+        ],
+        "reason": "禾表意，只表声，有聚集之意。",
+        "idiom": "积少成多",
+        "sentence": "积雪给屋顶戴上了白帽子。",
+        "rhetoric": "拟人",
+        "lessonWords": [
+          "积雪"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "lower-r17",
+    "title": "第17课 太空生活趣事多",
+    "unit": 6,
+    "cards": [
+      {
+        "char": "航",
+        "pinyin": "hɑ́ng",
+        "words": [
+          "航行",
+          "航天"
+        ],
+        "reason": "舟表意，亢表声，与船行有关。",
+        "idiom": null,
+        "sentence": "航行的船像白天鹅。",
+        "rhetoric": "比喻",
+        "lessonWords": [
+          "航天员"
+        ]
+      },
+      {
+        "char": "宇",
+        "pinyin": "yǔ",
+        "words": [
+          "宇宙",
+          "宇航员"
+        ],
+        "reason": "宀表意，于表声，原指屋檐。",
+        "idiom": null,
+        "sentence": "宇航员像鱼儿一样在舱内飘动。",
+        "rhetoric": "比喻",
+        "lessonWords": [
+          "宇宙飞船"
+        ]
+      },
+      {
+        "char": "宙",
+        "pinyin": "zhòu",
+        "words": [
+          "宇宙",
+          "宇宙飞船"
+        ],
+        "reason": "宀表意，由表声，今常与宇组成词。",
+        "idiom": null,
+        "sentence": "宇宙像一片无边的海洋。",
+        "rhetoric": "比喻",
+        "lessonWords": [
+          "宇宙飞船"
+        ]
+      },
+      {
+        "char": "或",
+        "pinyin": "huò",
+        "words": [
+          "或者",
+          "或许"
+        ],
+        "reason": "记字提示，注意口下面的一横，可表示选择。",
+        "idiom": null,
+        "sentence": "或许，星星也在听我唱歌。",
+        "rhetoric": "拟人",
+        "lessonWords": [
+          "或"
+        ]
+      },
+      {
+        "char": "浴",
+        "pinyin": "yù",
+        "words": [
+          "浴室",
+          "沐浴"
+        ],
+        "reason": "氵表意，谷表声，指洗澡。",
+        "idiom": null,
+        "sentence": "小树沐浴着金色的阳光。",
+        "rhetoric": "拟人",
+        "lessonWords": [
+          "浴桶"
+        ]
+      },
+      {
+        "char": "桶",
+        "pinyin": "tǒng",
+        "words": [
+          "水桶",
+          "木桶"
+        ],
+        "reason": "木表意，甬表声，是盛物的器具。",
+        "idiom": null,
+        "sentence": "水桶挺着圆圆的肚子。",
+        "rhetoric": "拟人",
+        "lessonWords": [
+          "浴桶"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "lower-g6",
+    "title": "语文园地六",
+    "unit": 6,
+    "cards": [
+      {
+        "char": "馆",
+        "pinyin": "guɑ̌n",
+        "words": [
+          "图书馆",
+          "饭馆"
+        ],
+        "reason": "饣表意，官表声，原指招待宾客的房舍。",
+        "idiom": null,
+        "sentence": "图书馆是知识的宝库。",
+        "rhetoric": "比喻",
+        "lessonWords": [
+          "博物馆",
+          "展览馆",
+          "科技馆",
+          "体育馆"
+        ]
+      },
+      {
+        "char": "所",
+        "pinyin": "suǒ",
+        "words": [
+          "住所",
+          "所有"
+        ],
+        "reason": "记字提示，右边是斤，今常指地方。",
+        "idiom": "众所周知",
+        "sentence": "大树是小鸟的住所。",
+        "rhetoric": "比喻",
+        "lessonWords": [
+          "研究所",
+          "哨所",
+          "诊所",
+          "律师事务所"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "lower-r18",
+    "title": "第18课 大象的耳朵",
+    "unit": 7,
+    "cards": [
+      {
+        "char": "扇",
+        "pinyin": "shɑ̀n",
+        "words": [
+          "扇子",
+          "电扇"
+        ],
+        "reason": "从户、羽，今指扇风的用具。",
+        "idiom": null,
+        "sentence": "扇子像一片大叶子。",
+        "rhetoric": "比喻",
+        "lessonWords": [
+          "扇子"
+        ]
+      },
+      {
+        "char": "慢",
+        "pinyin": "mɑ̀n",
+        "words": [
+          "慢慢",
+          "缓慢"
+        ],
+        "reason": "忄表意，曼表声，有速度低之意。",
+        "idiom": "细嚼慢咽",
+        "sentence": "慢慢爬动的蜗牛背着小房子。",
+        "rhetoric": "比喻",
+        "lessonWords": [
+          "慢慢地"
+        ]
+      },
+      {
+        "char": "遇",
+        "pinyin": "yù",
+        "words": [
+          "遇到",
+          "相遇"
+        ],
+        "reason": "辶表意，禺表声，指碰到。",
+        "idiom": "随遇而安",
+        "sentence": "春风遇到小花，轻轻打招呼。",
+        "rhetoric": "拟人",
+        "lessonWords": [
+          "遇到"
+        ]
+      },
+      {
+        "char": "定",
+        "pinyin": "dìng",
+        "words": [
+          "一定",
+          "决定"
+        ],
+        "reason": "宀表意，下面古文字与脚有关，有安定之意。",
+        "idiom": "一言为定",
+        "sentence": "春天一定听见了小草的呼唤。",
+        "rhetoric": "拟人",
+        "lessonWords": [
+          "一定"
+        ]
+      },
+      {
+        "char": "病",
+        "pinyin": "bìng",
+        "words": [
+          "生病",
+          "病人"
+        ],
+        "reason": "疒表意，丙表声，与疾病有关。",
+        "idiom": "手到病除",
+        "sentence": "生病的小树低下了头。",
+        "rhetoric": "拟人",
+        "lessonWords": [
+          "毛病"
+        ]
+      },
+      {
+        "char": "睡",
+        "pinyin": "shuì",
+        "words": [
+          "睡觉",
+          "睡梦"
+        ],
+        "reason": "目表意，垂表声，与闭眼休息有关。",
+        "idiom": null,
+        "sentence": "月亮在云被子里睡觉。",
+        "rhetoric": "拟人",
+        "lessonWords": [
+          "睡觉"
+        ]
+      },
+      {
+        "char": "根",
+        "pinyin": "gēn",
+        "words": [
+          "树根",
+          "根本"
+        ],
+        "reason": "木表意，艮表声，指植物的根。",
+        "idiom": "寻根问底",
+        "sentence": "树根像手，抓住大地。",
+        "rhetoric": "比喻",
+        "lessonWords": [
+          "两根"
+        ]
+      },
+      {
+        "char": "痛",
+        "pinyin": "tòng",
+        "words": [
+          "疼痛",
+          "痛快"
+        ],
+        "reason": "疒表意，甬表声，与疼痛有关。",
+        "idiom": "痛哭流涕",
+        "sentence": "痛快的笑声像串串银铃。",
+        "rhetoric": "比喻",
+        "lessonWords": [
+          "头痛"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "lower-r19",
+    "title": "第19课 蜘蛛开店",
+    "unit": 7,
+    "cards": [
+      {
+        "char": "店",
+        "pinyin": "diɑ̀n",
+        "words": [
+          "商店",
+          "书店"
+        ],
+        "reason": "广表意，占表声，指经营的处所。",
+        "idiom": null,
+        "sentence": "书店是故事的小家。",
+        "rhetoric": "比喻",
+        "lessonWords": [
+          "商店"
+        ]
+      },
+      {
+        "char": "决",
+        "pinyin": "jué",
+        "words": [
+          "决定",
+          "决心"
+        ],
+        "reason": "冫表意，夬表声，今有决定之意。",
+        "idiom": null,
+        "sentence": "决心像磐石一样坚定。",
+        "rhetoric": "比喻",
+        "lessonWords": [
+          "决定"
+        ]
+      },
+      {
+        "char": "需",
+        "pinyin": "xū",
+        "words": [
+          "需要",
+          "需求"
+        ],
+        "reason": "雨表意，而表声，今指需要。",
+        "idiom": "各取所需",
+        "sentence": "小树需要雨水，就像我需要饭菜。",
+        "rhetoric": "比喻",
+        "lessonWords": [
+          "只需"
+        ]
+      },
+      {
+        "char": "付",
+        "pinyin": "fù",
+        "words": [
+          "付出",
+          "交付"
+        ],
+        "reason": "从人、寸，古文字与用手交给有关。",
+        "idiom": null,
+        "sentence": "付出的汗水会开出成功的花。",
+        "rhetoric": "比喻",
+        "lessonWords": [
+          "付一元钱"
+        ]
+      },
+      {
+        "char": "夫",
+        "pinyin": "fū",
+        "words": [
+          "工夫",
+          "农夫"
+        ],
+        "reason": "古文字像头戴发簪的成年人。",
+        "idiom": null,
+        "sentence": "农夫像蜜蜂一样忙碌。",
+        "rhetoric": "比喻",
+        "lessonWords": [
+          "工夫"
+        ]
+      },
+      {
+        "char": "终",
+        "pinyin": "zhōng",
+        "words": [
+          "终于",
+          "终点"
+        ],
+        "reason": "纟表意，冬表声，有结束之意。",
+        "idiom": "善始善终",
+        "sentence": "终点像磁铁一样吸引着我。",
+        "rhetoric": "比喻",
+        "lessonWords": [
+          "终于"
+        ]
+      },
+      {
+        "char": "期",
+        "pinyin": "qī",
+        "words": [
+          "星期",
+          "日期"
+        ],
+        "reason": "月表意，其表声，与时间有关。",
+        "idiom": "不期而遇",
+        "sentence": "星期天像一颗甜糖。",
+        "rhetoric": "比喻",
+        "lessonWords": [
+          "星期"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "lower-r20",
+    "title": "第20课 青蛙卖泥塘",
+    "unit": 7,
+    "cards": [
+      {
+        "char": "蛙",
+        "pinyin": "wɑ̄",
+        "words": [
+          "青蛙",
+          "牛蛙"
+        ],
+        "reason": "虫表意，圭表声，是一种动物。",
+        "idiom": null,
+        "sentence": "青蛙敲响了池塘的小鼓。",
+        "rhetoric": "拟人",
+        "lessonWords": [
+          "青蛙"
+        ]
+      },
+      {
+        "char": "卖",
+        "pinyin": "mɑ̀i",
+        "words": [
+          "卖出",
+          "买卖"
+        ],
+        "reason": "记字提示，十下面是买，表示售出。",
+        "idiom": "自卖自夸",
+        "sentence": "买卖声像欢快的歌，飘满街头。",
+        "rhetoric": "比喻",
+        "lessonWords": [
+          "卖出"
+        ]
+      },
+      {
+        "char": "搬",
+        "pinyin": "bɑ̄n",
+        "words": [
+          "搬家",
+          "搬运"
+        ],
+        "reason": "扌表意，般表声，指移动物品。",
+        "idiom": "搬弄是非",
+        "sentence": "蚂蚁搬家，像一队小士兵。",
+        "rhetoric": "比喻",
+        "lessonWords": [
+          "搬到"
+        ]
+      },
+      {
+        "char": "倒",
+        "pinyin": "dɑ̀o",
+        "words": [
+          "倒下",
+          "摔倒"
+        ],
+        "reason": "亻表意，到表声，指倒下等。",
+        "idiom": "排山倒海",
+        "sentence": "小树倒下了，像疲倦的人。",
+        "rhetoric": "比喻",
+        "lessonWords": [
+          "倒"
+        ]
+      },
+      {
+        "char": "泉",
+        "pinyin": "quɑ́n",
+        "words": [
+          "泉水",
+          "温泉"
+        ],
+        "reason": "古文字像泉眼里流出的水。",
+        "idiom": null,
+        "sentence": "泉水弹着琴流向远方。",
+        "rhetoric": "拟人",
+        "lessonWords": [
+          "泉水"
+        ]
+      },
+      {
+        "char": "砍",
+        "pinyin": "kɑ̌n",
+        "words": [
+          "砍柴",
+          "砍树"
+        ],
+        "reason": "石表意，欠表声，指用刀斧劈。",
+        "idiom": null,
+        "sentence": "谁愿意砍树，毁掉小鸟的家呢？",
+        "rhetoric": "反问",
+        "lessonWords": [
+          "砍了"
+        ]
+      },
+      {
+        "char": "破",
+        "pinyin": "pò",
+        "words": [
+          "破坏",
+          "打破"
+        ],
+        "reason": "石表意，皮表声，有破损之意。",
+        "idiom": "牢不可破",
+        "sentence": "难道我们能随意破坏花草吗？",
+        "rhetoric": "反问",
+        "lessonWords": [
+          "破开"
+        ]
+      },
+      {
+        "char": "泳",
+        "pinyin": "yǒng",
+        "words": [
+          "游泳",
+          "泳池"
+        ],
+        "reason": "氵表意，永表声，指在水中游动。",
+        "idiom": null,
+        "sentence": "弟弟游泳时像一条小鱼。",
+        "rhetoric": "比喻",
+        "lessonWords": [
+          "游泳"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "lower-r21",
+    "title": "第21课 小毛虫",
+    "unit": 7,
+    "cards": [
+      {
+        "char": "仿",
+        "pinyin": "fɑ̌ng",
+        "words": [
+          "仿佛",
+          "模仿"
+        ],
+        "reason": "亻表意，方表声，有模仿之意。",
+        "idiom": null,
+        "sentence": "湖面仿佛一面镜子。",
+        "rhetoric": "比喻",
+        "lessonWords": [
+          "仿佛"
+        ]
+      },
+      {
+        "char": "佛",
+        "pinyin": "fú",
+        "words": [
+          "仿佛",
+          "佛像"
+        ],
+        "reason": "亻表意，弗表声，“仿佛”表示好像。",
+        "idiom": null,
+        "sentence": "白云仿佛一群绵羊。",
+        "rhetoric": "比喻",
+        "lessonWords": [
+          "仿佛"
+        ]
+      },
+      {
+        "char": "并",
+        "pinyin": "bìng",
+        "words": [
+          "并且",
+          "合并"
+        ],
+        "reason": "古文字像两个人并排站立。",
+        "idiom": null,
+        "sentence": "小河合并后，唱得更响了。",
+        "rhetoric": "拟人",
+        "lessonWords": [
+          "并不"
+        ]
+      },
+      {
+        "char": "任",
+        "pinyin": "rèn",
+        "words": [
+          "任何",
+          "任务"
+        ],
+        "reason": "亻表意，壬表声，有担当之意。",
+        "idiom": "任劳任怨",
+        "sentence": "任务像一座小山，等我攀登。",
+        "rhetoric": "比喻",
+        "lessonWords": [
+          "任何"
+        ]
+      },
+      {
+        "char": "何",
+        "pinyin": "hé",
+        "words": [
+          "任何",
+          "如何"
+        ],
+        "reason": "亻表意，可表声，今常用于提问。",
+        "idiom": "何乐不为",
+        "sentence": "如何让心情开花？去帮助别人吧。",
+        "rhetoric": "设问",
+        "lessonWords": [
+          "任何"
+        ]
+      },
+      {
+        "char": "纺",
+        "pinyin": "fɑ̌ng",
+        "words": [
+          "纺织",
+          "纺车"
+        ],
+        "reason": "纟表意，方表声，与加工纤维有关。",
+        "idiom": null,
+        "sentence": "纺车唱起了嗡嗡的歌。",
+        "rhetoric": "拟人",
+        "lessonWords": [
+          "纺织"
+        ]
+      },
+      {
+        "char": "织",
+        "pinyin": "zhī",
+        "words": [
+          "织布",
+          "编织"
+        ],
+        "reason": "纟表意，只表声，与制作布匹有关。",
+        "idiom": null,
+        "sentence": "蜘蛛织布时，还哼着歌。",
+        "rhetoric": "拟人",
+        "lessonWords": [
+          "纺织"
+        ]
+      },
+      {
+        "char": "迟",
+        "pinyin": "chí",
+        "words": [
+          "迟到",
+          "迟早"
+        ],
+        "reason": "辶表意，尺表声，有慢、晚之意。",
+        "idiom": "姗姗来迟",
+        "sentence": "难道我们可以天天迟到吗？",
+        "rhetoric": "反问",
+        "lessonWords": [
+          "迟疑"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "lower-g7",
+    "title": "语文园地七",
+    "unit": 7,
+    "cards": [
+      {
+        "char": "校",
+        "pinyin": "xiɑ̀o",
+        "words": [
+          "学校",
+          "校园"
+        ],
+        "reason": "木表意，交表声，今常指学校。",
+        "idiom": null,
+        "sentence": "学校是一座知识的花园。",
+        "rhetoric": "比喻",
+        "lessonWords": [
+          "校内"
+        ]
+      },
+      {
+        "char": "内",
+        "pinyin": "nèi",
+        "words": [
+          "室内",
+          "内心"
+        ],
+        "reason": "记字提示，冂里面是人，表示里面。",
+        "idiom": null,
+        "sentence": "内心的快乐像泉水往外冒。",
+        "rhetoric": "比喻",
+        "lessonWords": [
+          "校内"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "lower-r22",
+    "title": "第22课 羿射九日",
+    "unit": 8,
+    "cards": [
+      {
+        "char": "射",
+        "pinyin": "shè",
+        "words": [
+          "射箭",
+          "照射"
+        ],
+        "reason": "记字提示，左身右寸，古文字与射箭有关。",
+        "idiom": null,
+        "sentence": "阳光照射着大地，送来温暖的拥抱。",
+        "rhetoric": "拟人",
+        "lessonWords": [
+          "射下"
+        ]
+      },
+      {
+        "char": "最",
+        "pinyin": "zuì",
+        "words": [
+          "最后",
+          "最好"
+        ],
+        "reason": "记字提示，上曰下取，表示程度最高。",
+        "idiom": null,
+        "sentence": "最后一片叶子像小手一样招着。",
+        "rhetoric": "比喻",
+        "lessonWords": [
+          "最后"
+        ]
+      },
+      {
+        "char": "始",
+        "pinyin": "shǐ",
+        "words": [
+          "开始",
+          "始终"
+        ],
+        "reason": "女表意，台表声，表示开始。",
+        "idiom": "善始善终",
+        "sentence": "开始读书，就像打开一扇窗。",
+        "rhetoric": "比喻",
+        "lessonWords": [
+          "开始"
+        ]
+      },
+      {
+        "char": "换",
+        "pinyin": "huɑ̀n",
+        "words": [
+          "交换",
+          "更换"
+        ],
+        "reason": "扌表意，奂表声，表示交换。",
+        "idiom": null,
+        "sentence": "秋天给大树更换了金色外衣。",
+        "rhetoric": "拟人",
+        "lessonWords": [
+          "换上"
+        ]
+      },
+      {
+        "char": "值",
+        "pinyin": "zhí",
+        "words": [
+          "值日",
+          "值得"
+        ],
+        "reason": "亻表意，直表声，今常指轮到做事。",
+        "idiom": "价值连城",
+        "sentence": "值日的同学像勤劳的小蜜蜂。",
+        "rhetoric": "比喻",
+        "lessonWords": [
+          "值日"
+        ]
+      },
+      {
+        "char": "弓",
+        "pinyin": "gōng",
+        "words": [
+          "弓箭",
+          "弹弓"
+        ],
+        "reason": "古文字像弯曲的弓。",
+        "idiom": "惊弓之鸟",
+        "sentence": "弓箭上的弓像弯弯的月亮。",
+        "rhetoric": "比喻",
+        "lessonWords": [
+          "神弓"
+        ]
+      },
+      {
+        "char": "炎",
+        "pinyin": "yɑ́n",
+        "words": [
+          "炎热",
+          "消炎"
+        ],
+        "reason": "两个火上下相叠，表示热。",
+        "idiom": "世态炎凉",
+        "sentence": "炎热的太阳像个大火球。",
+        "rhetoric": "比喻",
+        "lessonWords": [
+          "炎热"
+        ]
+      },
+      {
+        "char": "此",
+        "pinyin": "cǐ",
+        "words": [
+          "从此",
+          "此时"
+        ],
+        "reason": "从止、匕，今指这个、这里。",
+        "idiom": "此起彼伏",
+        "sentence": "此时的湖面像一面镜子。",
+        "rhetoric": "比喻",
+        "lessonWords": [
+          "从此"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "lower-r23",
+    "title": "第23课 黄帝的传说",
+    "unit": 8,
+    "cards": [
+      {
+        "char": "忽",
+        "pinyin": "hū",
+        "words": [
+          "忽然",
+          "忽视"
+        ],
+        "reason": "心表意，勿表声，有不留意之意。",
+        "idiom": "忽冷忽热",
+        "sentence": "忽然，风儿跑进了教室。",
+        "rhetoric": "拟人",
+        "lessonWords": [
+          "忽然"
+        ]
+      },
+      {
+        "char": "件",
+        "pinyin": "jiɑ̀n",
+        "words": [
+          "一件",
+          "文件"
+        ],
+        "reason": "亻表意，牛表声，今可作量词。",
+        "idiom": null,
+        "sentence": "一件红衣像一团小火焰。",
+        "rhetoric": "比喻",
+        "lessonWords": [
+          "这件事"
+        ]
+      },
+      {
+        "char": "启",
+        "pinyin": "qǐ",
+        "words": [
+          "启发",
+          "开启"
+        ],
+        "reason": "从户、口，有打开之意。",
+        "idiom": null,
+        "sentence": "启发像火花，点亮了想法。",
+        "rhetoric": "比喻",
+        "lessonWords": [
+          "启发"
+        ]
+      },
+      {
+        "char": "召",
+        "pinyin": "zhɑ̀o",
+        "words": [
+          "号召",
+          "召集"
+        ],
+        "reason": "口表意，刀表声，表示呼唤。",
+        "idiom": null,
+        "sentence": "春风号召花儿一起开放。",
+        "rhetoric": "拟人",
+        "lessonWords": [
+          "号召"
+        ]
+      },
+      {
+        "char": "众",
+        "pinyin": "zhòng",
+        "words": [
+          "众多",
+          "民众"
+        ],
+        "reason": "三个人，表示人多。",
+        "idiom": "众所周知",
+        "sentence": "众多星星像撒在天空的宝石。",
+        "rhetoric": "比喻",
+        "lessonWords": [
+          "民众"
+        ]
+      },
+      {
+        "char": "完",
+        "pinyin": "wɑ́n",
+        "words": [
+          "完成",
+          "完美"
+        ],
+        "reason": "宀表意，元表声，表示完整。",
+        "idiom": "完好无损",
+        "sentence": "完成作业，心情像鸟儿一样轻快。",
+        "rhetoric": "比喻",
+        "lessonWords": [
+          "干完"
+        ]
+      },
+      {
+        "char": "却",
+        "pinyin": "què",
+        "words": [
+          "退却",
+          "却步"
+        ],
+        "reason": "卩表意，去表声，有退后之意。",
+        "idiom": "望而却步",
+        "sentence": "困难像山，我也不退却。",
+        "rhetoric": "比喻",
+        "lessonWords": [
+          "却"
+        ]
+      },
+      {
+        "char": "供",
+        "pinyin": "gōng",
+        "words": [
+          "提供",
+          "供应"
+        ],
+        "reason": "亻表意，共表声，表示供给。",
+        "idiom": "供不应求",
+        "sentence": "大树提供绿伞，让我们乘凉。",
+        "rhetoric": "比喻",
+        "lessonWords": [
+          "提供"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "lower-r24",
+    "title": "第24课 大禹治水",
+    "unit": 8,
+    "cards": [
+      {
+        "char": "治",
+        "pinyin": "zhì",
+        "words": [
+          "治水",
+          "治病"
+        ],
+        "reason": "氵表意，台表声，有治理之意。",
+        "idiom": null,
+        "sentence": "治水的人们像坚固的堤坝。",
+        "rhetoric": "比喻",
+        "lessonWords": [
+          "治服",
+          "治水"
+        ]
+      },
+      {
+        "char": "洪",
+        "pinyin": "hóng",
+        "words": [
+          "洪水",
+          "山洪"
+        ],
+        "reason": "氵表意，共表声，指大水。",
+        "idiom": "洪水猛兽",
+        "sentence": "洪水像猛兽一样扑来。",
+        "rhetoric": "比喻",
+        "lessonWords": [
+          "洪水"
+        ]
+      },
+      {
+        "char": "姓",
+        "pinyin": "xìng",
+        "words": [
+          "百姓",
+          "姓名"
+        ],
+        "reason": "女表意，生表声，表示家族称号。",
+        "idiom": "隐姓埋名",
+        "sentence": "姓名是一张小小的名片。",
+        "rhetoric": "比喻",
+        "lessonWords": [
+          "百姓"
+        ]
+      },
+      {
+        "char": "带",
+        "pinyin": "dɑ̀i",
+        "words": [
+          "带领",
+          "带子"
+        ],
+        "reason": "古文字像束在腰间的带子。",
+        "idiom": null,
+        "sentence": "带子像一条细细的河。",
+        "rhetoric": "比喻",
+        "lessonWords": [
+          "带领"
+        ]
+      },
+      {
+        "char": "必",
+        "pinyin": "bì",
+        "words": [
+          "必须",
+          "必要"
+        ],
+        "reason": "记字提示，注意笔顺，表示一定、必须。",
+        "idiom": null,
+        "sentence": "遵守规则难道不是必须的吗？",
+        "rhetoric": "比喻",
+        "lessonWords": [
+          "必须"
+        ]
+      },
+      {
+        "char": "须",
+        "pinyin": "xū",
+        "words": [
+          "必须",
+          "胡须"
+        ],
+        "reason": "彡表意，页表意，原与胡须有关。",
+        "idiom": null,
+        "sentence": "爷爷的胡须像一团白雪。",
+        "rhetoric": "比喻",
+        "lessonWords": [
+          "必须"
+        ]
+      },
+      {
+        "char": "仍",
+        "pinyin": "réng",
+        "words": [
+          "仍然",
+          "仍旧"
+        ],
+        "reason": "亻表意，乃表声，表示依旧。",
+        "idiom": null,
+        "sentence": "天冷了，松树仍然挺着胸。",
+        "rhetoric": "拟人",
+        "lessonWords": [
+          "仍然"
+        ]
+      },
+      {
+        "char": "继",
+        "pinyin": "jì",
+        "words": [
+          "继续",
+          "继承"
+        ],
+        "reason": "纟表意，右边表声，有接续之意。",
+        "idiom": "夜以继日",
+        "sentence": "继续读书，就是继续给心灵浇水。",
+        "rhetoric": "比喻",
+        "lessonWords": [
+          "继续"
+        ]
+      },
+      {
+        "char": "续",
+        "pinyin": "xù",
+        "words": [
+          "继续",
+          "陆续"
+        ],
+        "reason": "纟表意，卖表声，表示连接不断。",
+        "idiom": "断断续续",
+        "sentence": "小朋友陆续进门，像归巢的小鸟。",
+        "rhetoric": "比喻",
+        "lessonWords": [
+          "继续"
+        ]
+      },
+      {
+        "char": "业",
+        "pinyin": "yè",
+        "words": [
+          "农业",
+          "作业"
+        ],
+        "reason": "记字提示，中间两竖，今常指工作或事业。",
+        "idiom": "安居乐业",
+        "sentence": "作业本上的字像整齐的小士兵。",
+        "rhetoric": "比喻",
+        "lessonWords": [
+          "农业",
+          "安居乐业"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "lower-g8",
+    "title": "语文园地八",
+    "unit": 8,
+    "cards": [
+      {
+        "char": "灿",
+        "pinyin": "cɑ̀n",
+        "words": [
+          "灿烂",
+          "金灿灿"
+        ],
+        "reason": "火表意，山表声，表示光彩明亮。",
+        "idiom": "灿烂夺目",
+        "sentence": "金灿灿的麦田像大海。",
+        "rhetoric": "比喻",
+        "lessonWords": [
+          "灿烂"
+        ]
+      },
+      {
+        "char": "烂",
+        "pinyin": "lɑ̀n",
+        "words": [
+          "灿烂",
+          "烂泥"
+        ],
+        "reason": "火表意，兰表声，有光彩鲜明之意。",
+        "idiom": "灿烂夺目",
+        "sentence": "灿烂的笑容像阳光。",
+        "rhetoric": "比喻",
+        "lessonWords": [
+          "灿烂"
+        ]
+      }
+    ]
+  }
+]
