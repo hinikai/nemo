@@ -1,0 +1,17 @@
+[Unit]
+Description=Nemo Web on port 4180
+After=network.target
+
+[Service]
+Type=simple
+WorkingDirectory=/mnt/nikai/git/nemo
+Environment=NODE_ENV=production
+Environment=PATH=/home/nikai/.nvm/versions/node/v20.20.1/bin:/usr/local/bin:/usr/bin:/bin
+ExecStartPre=/usr/bin/test -r /mnt/nikai/git/nemo/dist/index.html
+ExecStart=/home/nikai/.nvm/versions/node/v20.20.1/bin/node /mnt/nikai/git/nemo/node_modules/vite/bin/vite.js preview --host 127.0.0.1 --port 4180 --strictPort
+Restart=always
+RestartSec=5
+TimeoutStopSec=30
+
+[Install]
+WantedBy=default.target
